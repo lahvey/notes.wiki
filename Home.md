@@ -1,4 +1,4 @@
-1. DNS resolve is very slow after using Tunnelblick to set OpenVPN.
+1. DNS resolve becomes very slow after using Tunnelblick to set OpenVPN.
 
 > scutil --dns
 
@@ -31,3 +31,6 @@ Diagnostic with the following commands.
 * cat /etc/resolv.conf
 
 Solution: Set DNS server manually and renew DHCP lease.
+For more reasons, see 
+> /Applications/Tunnelblick.app/Contents/Resources/client.up.tunnelblick.sh 
+> /Applications/Tunnelblick.app/Contents/Resources/client.down.tunnelblick.sh
