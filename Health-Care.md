@@ -6,7 +6,7 @@
 2015/01/17 | [平安慢病：血压计血糖仪这些都不是重点，以平台切入慢病管理才是关键](http://36kr.com/p/218207.html) | 高博士血压计
 2015/01/09 | [慢病管理：如果记录分享是1.0，医生呵护是2.0，那么2.1是什么呢？](http://36kr.com/p/218573.html) | [糖尿病助手Omada Health](https://omadahealth.com/)
 2015/01/05 | [糖友App“微糖”：版本更新打磨易用性，Ⅱ型糖友占比过半再次说明生活习惯重要性](http://36kr.com/p/218376.html) | [微糖](http://www.welltang.com/)
-2014/12/29 | [一家年利润300亿的保险公司要怎么布局移动健康医疗？](http://36kr.com/p/218207.html) | [平安好医生](http://apps.jk.cn/downloadpage/releases/211/pc/) 家庭医生团
+2014/12/29 | [一家年利润300亿的保险公司要怎么布局移动健康医疗？](http://36kr.com/p/218207.html) | [平安好医生](http://apps.jk.cn/downloadpage/releases/211/pc/)
 2014/11/15 | [从病历记录、病友圈互助到医生随访，易诊为肝病患者打造更垂直的医疗健康服务](http://36kr.com/p/216979.html) | [易诊](http://www.yizhenapp.com/)
 2014/10/30 | [协助医生高效随访管理病人的“易问医”，想要培养医患的信息录入习惯](http://36kr.com/p/216542.html) | [易问医](http://www.askdr.cn/)
 2014/05/08 | [慢性病院外管理果然是块硬骨头？初创公司“HealthCrew”用互联网重塑慢性病院外管理](http://36kr.com/p/211819.html) | [HealthCrew](http://healthcrew.me/)
