@@ -1,0 +1,11 @@
+* :e! =Reload file
+* Ctrl+F/B=Scroll Page
+* Ctrl+U/D=Scroll Half Page
+* Ctrl+Y/E=Scroll One Line
+* $=Move to the end of the line
+* 0=Move to the beginning of the line
+* H=Jump to the top of the screen
+* M=Jump to the middle of the screen
+* L=Jump to the bottom of the screen
+* G=Jump to end of file
+* 1G/gg=Jump to beginning of file
