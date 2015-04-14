@@ -1,5 +1,6 @@
+
 ### 常用命令
-* sudo lsof -i TCP:80 // list process listening on port 80
+* sudo lsof -i TCP:80 // [Who is listening on a given TCP port on Mac OS X?](http://stackoverflow.com/questions/4421633/who-is-listening-on-a-given-tcp-port-on-mac-os-x)
 * scp local_file root@192.168.0.100:folder
 * scp -r local_folder root@ip:folder
 
@@ -19,3 +20,9 @@
 
 ### 特别目录位置
 Lib: /usr/local/lib
+
+### Terminal
+Profile->Advanced->Set locale environment variables on startup
+选中时：ssh显示中文乱码
+未选时：本地不能输入中文
+注意：需要开启新Tab或窗口才能生效
