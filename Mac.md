@@ -4,6 +4,7 @@
 * scp local_file root@192.168.0.100:folder
 * scp -r local_folder root@ip:folder
 * mkdir path && cd $_
+* 显示隐藏文件：defaults write com.apple.finder AppleShowAllFiles -bool true/false
 
 ### 快捷键
 * Delete =删除光标前一个字符；
@@ -26,7 +27,9 @@ Lib: /usr/local/lib
 
 ### Terminal
 * Profile->Advanced->Set locale environment variables on startup
+```
 选中时：ssh显示中文乱码
 未选时：本地不能输入中文
 注意：需要开启新Tab或窗口才能生效
+```
 * Get file path: Drag and drop the file to Terminal. (Mac is designed for consumer environment but for work)
