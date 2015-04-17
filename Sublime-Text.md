@@ -1,4 +1,6 @@
-* Select Column: Option+Command+Select
+### Commands
+* Command+Shift+P -> Package Control
+* Option+Command+Select -> Select Column
 * Right click in the file -> Reveal in Side Bar
 * [Key Bindings](http://docs.sublimetext.info/en/latest/reference/key_bindings.html): Saved as /Library/Application Support/Sublime Text 3/Packages/User/Default.sublime-keymap
 ```javascript
@@ -21,3 +23,14 @@
 	"bold_folder_labels": true,
 }
 ```
+### Plugins
+* jsFormat
+* [Git Gutter](http://www.jisaacks.com/gitgutter)
+* [SublimeLinter](http://sublimelinter.readthedocs.org/en/latest/index.html)
+* [BracketHighlighter](https://github.com/facelessuser/BracketHighlighter)
+
+### Theme
+* [Soda](http://buymeasoda.github.io/soda-theme/)
+* [Spacegray](http://kkga.github.io/spacegray/)
+* [Solarized](http://ethanschoonover.com/solarized/)
+* [Base16](https://github.com/chriskempson/base16-textmate)
