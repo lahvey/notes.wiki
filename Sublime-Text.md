@@ -2,6 +2,7 @@
 * Command+Shift+P -> Package Control
 * Option+Command+Select -> Select Column
 * Right click in the file -> Reveal in Side Bar
+* View → Side Bar → Show Open Files
 * [Key Bindings](http://docs.sublimetext.info/en/latest/reference/key_bindings.html): Saved as /Library/Application Support/Sublime Text 3/Packages/User/Default.sublime-keymap
 ```javascript
 [{
