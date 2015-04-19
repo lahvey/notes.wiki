@@ -28,7 +28,7 @@
 ### Plugins
 * jsFormat
 * [Git Gutter](http://www.jisaacks.com/gitgutter)
-* [SublimeLinter](http://sublimelinter.readthedocs.org/en/latest/index.html)
+* [SublimeLinter](http://sublimelinter.readthedocs.org/en/latest/index.html) / [jshint](https://github.com/SublimeLinter/SublimeLinter-jshint) / [jsxhint](https://github.com/SublimeLinter/SublimeLinter-jsxhint) / [html-tidy](https://github.com/SublimeLinter/SublimeLinter-html-tidy)
 * [BracketHighlighter](https://github.com/facelessuser/BracketHighlighter)
 
 ### Theme
