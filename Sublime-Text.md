@@ -22,6 +22,7 @@
 	"fade_fold_buttons": false,
 	"word_wrap": true,
 	"bold_folder_labels": true,
+	"draw_white_space": "all"
 }
 ```
 ### Plugins
