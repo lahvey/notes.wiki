@@ -3,14 +3,14 @@
 * Option+Command+Select -> Select Column
 * Right click in the file -> Reveal in Side Bar
 * View → Side Bar → Show Open Files
-* [Key Bindings](http://docs.sublimetext.info/en/latest/reference/key_bindings.html): Saved as /Library/Application Support/Sublime Text 3/Packages/User/Default.sublime-keymap
+* [Key Bindings](http://docs.sublimetext.info/en/latest/reference/key_bindings.html): Preferences -> Key Bindings - User
 ```javascript
 [{
 	"keys": ["ctrl+alt+s"],
 	"command": "reveal_in_side_bar"
 }]
 ```
-* UI Beautify: Consolas/Monaco (/Library/Application Support/Sublime Text 3/Packages/User/Preferences.sublime-settings)
+* UI Beautify: Consolas/Monaco (Preferences -> Settings - User)
 ```javascript
 {
 	"font_face": "Consolas",
