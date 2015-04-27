@@ -8,3 +8,4 @@ uname －a
 getconf LONG_BIT
 lsb_release -a
 ```
+* [打包解压](http://www.haojifang.cn/linux-tar-gzip.html)
