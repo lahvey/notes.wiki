@@ -6,3 +6,4 @@
 * Todo
 - [x] Done
 - [ ] To Be Done
+* [Rebase](https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request)
