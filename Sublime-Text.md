@@ -39,6 +39,7 @@
     "indent_char": " ",
     "eol": "\n",
     "indent_level": 0,
+    "indent_with_tabs": false,
     "preserve_newlines": true,
     "max_preserve_newlines": 10,
     "jslint_happy": false,
