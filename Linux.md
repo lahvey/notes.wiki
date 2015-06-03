@@ -1,4 +1,7 @@
-
+* SSH
+```
+cat ~/.ssh/id_rsa.pub | ssh root@<host> "cat >> ~/.ssh/authorized_keys"
+```
 * 查看系统版本
 ```shell
 cat /etc/issue
