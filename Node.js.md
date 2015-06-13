@@ -7,7 +7,8 @@
 
 ### forever
 ```
-$ crontab [-u <user>] -e
-@reboot /usr/bin/forever start /root/node/index.js //`which forever`
-$ crontab [-u <user>] -l 
+$ crontab -e [-u <user>]
+$ which forever
+@reboot /usr/bin/forever start /root/node/index.js
+$ crontab -l [-u <user>]
 ```
