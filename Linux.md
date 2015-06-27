@@ -33,3 +33,6 @@ $ cat /proc/uptime| awk -F. '{run_days=$1 / 86400;run_hour=($1 % 86400)/3600;run
 ### [打包解压](http://www.haojifang.cn/linux-tar-gzip.html)
 ### Command
 * pgrep -l node
+
+### Nginx
+CentOS - yum install http://nginx.org/packages/mainline/centos/6/x86_64/RPMS/nginx-1.9.2-1.el6.ngx.x86_64.rpm
