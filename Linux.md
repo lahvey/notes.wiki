@@ -35,4 +35,8 @@ $ cat /proc/uptime| awk -F. '{run_days=$1 / 86400;run_hour=($1 % 86400)/3600;run
 * pgrep -l node
 
 ### Nginx
-CentOS - yum install http://nginx.org/packages/mainline/centos/6/x86_64/RPMS/nginx-1.9.2-1.el6.ngx.x86_64.rpm
+* CentOS - yum install http://nginx.org/packages/mainline/centos/6/x86_64/RPMS/nginx-1.9.2-1.el6.ngx.x86_64.rpm
+* index.html not work - check error log `/var/log/nginx/error.log` if there are permission errors:
+```
+ *1 stat() "/root/public/" failed (13: Permission denied)
+```
