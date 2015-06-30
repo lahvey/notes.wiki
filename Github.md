@@ -1,13 +1,17 @@
-### Command 
+### Merge 
 * [Merge Tool](http://git-scm.com/docs/git-mergetool) [GUI](http://www.gitguys.com/topics/merging-with-a-gui/)
 * git mergetool -t diffmerge/kdiff3/meld
-### 技巧
+
+### Rebase
+* [Rebase](https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request)
+* git reset --hard &lt;sha1-commit-id&gt;|HEAD|HEAD~1|HEAD~n [Stack Overflow](http://stackoverflow.com/questions/1338728/delete-commits-from-a-branch-in-git)
+
+### Skill
+* [GitFlow笔记](https://github.com/xirong/my-git)
 * 在URL中添加?w=1就可以在显示diff时忽略空格
 * Todo
 - [x] Done
 - [ ] To Be Done
-* [Rebase](https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request) / [GitFlow笔记](https://github.com/xirong/my-git)
-* git reset --hard &lt;sha1-commit-id&gt;|HEAD|HEAD~1|HEAD~n [Stack Overflow](http://stackoverflow.com/questions/1338728/delete-commits-from-a-branch-in-git)
 
 ### [Squash All Commits into a Single Commit](https://github.com/ginatrapani/todo.txt-android/wiki/Squash-All-Commits-Related-to-a-Single-Issue-into-a-Single-Commit)
 squash the first 3 commits:
