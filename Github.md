@@ -8,3 +8,19 @@
 - [ ] To Be Done
 * [Rebase](https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request) / [GitFlow笔记](https://github.com/xirong/my-git)
 * git reset --hard &lt;sha1-commit-id&gt;|HEAD|HEAD~1|HEAD~n [Stack Overflow](http://stackoverflow.com/questions/1338728/delete-commits-from-a-branch-in-git)
+
+### [Squash All Commits into a Single Commit](https://github.com/ginatrapani/todo.txt-android/wiki/Squash-All-Commits-Related-to-a-Single-Issue-into-a-Single-Commit)
+squash the first 3 commits:
+```
+$ git rebase -i HEAD~3
+```
+```
+pick 957fbfb comment A
+squash 9bb71ff comment B
+squash e60d97a comment C
+```
+edit the commit message and push
+```
+$ git commit --amend
+$ git push origin <branch> --force
+```
