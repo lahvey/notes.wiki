@@ -14,3 +14,6 @@ Solution: set initial default value for the model.
 ```js
 $scope.type = 'a';
 ```
+
+### $scope.$watch
+[![The Three Watch Depths of AngularJS](http://teropa.info/images/angular_watch_depths.png)](http://teropa.info/blog/2014/01/26/the-three-watch-depths-of-angularjs.html)
