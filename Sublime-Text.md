@@ -1,5 +1,6 @@
 ### Commands
 * Command+Shift+P -> Package Control
+* Command+P -> Quick Locate File
 * Option+Command+Select -> Select Column
 * Right click in the file -> Reveal in Side Bar
 * View → Side Bar → Show Open Files
