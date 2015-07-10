@@ -18,6 +18,8 @@
 * Command+L/R = Home/End
 * Command+M = 最小化当前窗口
 * Command+Option+M = 最小化当前应用程序所有窗口
+* Option+Click on green icon = 最大化当前窗口
+* ⌥ + ⇧ + Click on green icon = 最大化Chrome窗口
 * Command+H = 隐藏当前应用程序所有窗口
 * Command+Option+H = 隐藏除当前应用程序之外所有程序窗口
 * Command+Option+M+H = 隐藏所有应用程序窗口
