@@ -24,11 +24,11 @@
 * Command+Option+H = 隐藏除当前应用程序之外所有程序窗口
 * Command+Option+M+H = 隐藏所有应用程序窗口
 
-### 特别目录位置
-Lib: /usr/local/lib
-Nginx: /usr/local/opt/nginx/bin/nginx
-Ngnix.config: /usr/local/etc/nginx/nginx.conf
-Nginx.logs: /usr/local/opt/nginx/logs/
+### 常用目录位置
+* Lib: /usr/local/lib
+* Nginx: /usr/local/opt/nginx/bin/nginx
+* Ngnix.config: /usr/local/etc/nginx/nginx.conf
+* Nginx.logs: /usr/local/opt/nginx/logs/
 
 ### Terminal
 * Profile->Advanced->Set locale environment variables on startup
