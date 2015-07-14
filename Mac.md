@@ -26,6 +26,9 @@
 
 ### 特别目录位置
 Lib: /usr/local/lib
+Nginx: /usr/local/opt/nginx/bin/nginx
+Ngnix.config: /usr/local/etc/nginx/nginx.conf
+Nginx.logs: /usr/local/opt/nginx/logs/
 
 ### Terminal
 * Profile->Advanced->Set locale environment variables on startup
