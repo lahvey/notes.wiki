@@ -13,9 +13,9 @@
 - [x] Done
 - [ ] To Be Done
 * Git Ignore
-1. .gitignore
-2. $GIT_DIR/info/exclude
-3. $HOME/.config/git/ignore (core.excludesFile in ~/.gitconfig as default)
+ 1. .gitignore
+ 2. $GIT_DIR/info/exclude
+ 3. $HOME/.config/git/ignore (core.excludesFile in ~/.gitconfig as default)
 
 ### [Squash All Commits into a Single Commit](https://github.com/ginatrapani/todo.txt-android/wiki/Squash-All-Commits-Related-to-a-Single-Issue-into-a-Single-Commit)
 squash the first 3 commits:
