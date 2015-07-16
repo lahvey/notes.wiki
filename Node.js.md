@@ -5,6 +5,7 @@
 
 ### NPM
 * [publish modules](https://gist.github.com/coolaj86/1318304)
+* `--` lets you pass arguments through to package scripts, such as `npm run grunt -- --version`
 
 ### forever
 ```
