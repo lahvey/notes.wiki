@@ -1,5 +1,6 @@
 # PostgreSQL
 ## Install
+* CentOS 6/PostgreSQL 9.4
 * http://www.postgresql.org/download/
 ```shell
 $ yum install postgresql94-server postgresql94-contrib
