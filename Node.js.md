@@ -14,3 +14,9 @@ $ which forever
 @reboot /usr/bin/forever start /root/node/index.js
 $ crontab -l [-u <user>]
 ```
+
+### Issues
+* When using jshint & bluebird, it throws `Redefinition of 'Promise'`
+```js
+"predef": [ "-Promise" ]
+```
