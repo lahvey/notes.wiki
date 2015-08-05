@@ -37,5 +37,5 @@
 未选时：本地不能输入中文
 注意：需要开启新Tab或窗口才能生效
 ```
-* .bash_profile优先，忽略.bashrc和.profile，参考[bash](https://developer.apple.com/library/mac/documentation/Darwin/Reference/ManPages/man1/bash.1.html)
+* .bash_profile优先，忽略.bashrc和.profile(或者加入`. ~/.bashrc`)，参考[bash](https://developer.apple.com/library/mac/documentation/Darwin/Reference/ManPages/man1/bash.1.html)
 * Get file path: Drag and drop the file to Terminal. (Mac is designed for consumer environment but for work)
