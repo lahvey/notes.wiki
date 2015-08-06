@@ -20,3 +20,4 @@ $scope.type = 'a';
 
 ### 
 * [ui-router debug](http://stackoverflow.com/questions/20745761/what-is-the-angular-ui-router-lifecycle-for-debugging-silent-errors/20786262#20786262)
+* [bind array to checkbox](http://stackoverflow.com/questions/14514461/how-can-angularjs-bind-to-list-of-checkbox-values)
