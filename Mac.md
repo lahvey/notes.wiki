@@ -43,5 +43,8 @@
 if [ -f ~/.bashrc ]; then
     source ~/.bashrc
 fi
+if [ -f ~/.profile ]; then
+    . ~/.profile
+fi
 ```
 * Get file path: Drag and drop the file to Terminal. (Mac is designed for consumer environment but for work)
