@@ -5,6 +5,15 @@
 ### Rebase
 * [Rebase](https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request)
 * git reset --hard &lt;sha1-commit-id&gt;|HEAD|HEAD~1|HEAD~n [Stack Overflow](http://stackoverflow.com/questions/1338728/delete-commits-from-a-branch-in-git)
+* git fork update
+```
+$ git remote
+$ git remote add <some name> <original git url>
+// git remote add webot https://github.com/node-webot/wechat-api
+$ git fetch <some name>
+$ git merge <some name>/master
+$ git push origin master
+```
 
 ### Skill
 * [GitFlow笔记](https://github.com/xirong/my-git)
