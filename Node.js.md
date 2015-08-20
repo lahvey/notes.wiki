@@ -21,3 +21,9 @@ $ crontab -l [-u <user>]
 "predef": [ "-Promise" ]
 ```
 * [wechat shakearound](http://mp.weixin.qq.com/wiki/3/9fe34e4bfdc162ff173d85d98dc06db3.html) js file must be included in body but not head, because it uses document.body which is not set in head.
+
+### Tips
+* get request url
+```js
+var fullUrl = req.protocol + '://' + req.get('Host') + req.originalUrl;
+```
