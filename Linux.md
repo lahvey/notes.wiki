@@ -31,6 +31,9 @@ $ cat /proc/uptime| awk -F. '{run_days=$1 / 86400;run_hour=($1 % 86400)/3600;run
 * /var/log/wtmp 该日志文件永久记录每个用户登录、注销及系统的启动、停机的事件
 
 ### [打包解压](http://www.haojifang.cn/linux-tar-gzip.html)
+* zip - tar -zcvf /tmp/etc.tar.gz /etc
+* unzip - tar -zxvf /tmp/etc.tar.gz
+
 ### Command
 * `pgrep -l node`
 * `ps auxf | grep nginx`
