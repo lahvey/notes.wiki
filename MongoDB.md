@@ -19,3 +19,7 @@ db.collectionName.remove({key : value}) |	will remove the documents matching the
 * /etc/mongod.conf
 * /etc/init/mongod.conf
 * mongod --config /etc/mongodb.conf
+
+### Backup & Restore
+* `mongodump -d dbName -o dir`
+* `mongorestore -d dbName dir/dbName`
