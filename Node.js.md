@@ -7,14 +7,17 @@
 * [publish modules](https://gist.github.com/coolaj86/1318304)
 * `--` lets you pass arguments through to package scripts, such as `npm run grunt -- --version`
 
-### forever
+### pm2.forever
 ```
 $ crontab -e [-u <user>]
 $ which forever
 @reboot /usr/bin/forever start /root/node/index.js
 $ crontab -l [-u <user>]
 ```
-
+```shell
+$ npm install pm2 -g --unsafe-perm
+$ pm2 start app.js -x -- --prod
+```
 ### Issues
 * When using jshint & bluebird, it throws `Redefinition of 'Promise'`
 ```js
