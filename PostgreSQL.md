@@ -12,11 +12,11 @@ $ chkconfig postgresql-9.4 on
 $ sudo -u postgres psql
 $ su -u postgres
 # psql
+# ALTER USER postgres WITH PASSWORD 'postgres';
 # show all;
 # show listen_addresses;
 # show config_file;
 # show hba_file;
-# ALTER USER postgres WITH PASSWORD 'postgres';
 # select * from pg_shadow;
 ```
 ### CentOS
