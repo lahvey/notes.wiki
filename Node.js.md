@@ -30,3 +30,12 @@ $ pm2 start app.js -x -- --prod
 ```js
 var fullUrl = req.protocol + '://' + req.get('Host') + req.originalUrl;
 ```
+
+### SailsJS
+```js
+sails.config.views.locals = {
+  title: 'site title',
+  keywords: 'site keywords',
+  description: 'site description'
+}
+```
