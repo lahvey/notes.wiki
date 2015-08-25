@@ -49,3 +49,4 @@ $ cat /proc/uptime| awk -F. '{run_days=$1 / 86400;run_hour=($1 % 86400)/3600;run
 
 ### CentOS
 * Java upgrade - [Java7](http://tecadmin.net/steps-to-install-java-on-centos-5-6-or-rhel-5-6/)
+* Python Install - [Python 2.7](https://www.digitalocean.com/community/tutorials/how-to-set-up-python-2-7-6-and-3-3-3-on-centos-6-4)/[setuptools](https://pypi.python.org/pypi/setuptools)
