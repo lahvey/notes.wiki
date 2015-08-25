@@ -1,3 +1,7 @@
+## PAC Script
+* [gfwlist](https://github.com/gfwlist/gfwlist)
+* [genpac](https://github.com/JinnLynn/genpac)
+
 ## Shadowsocks
 * Mac version does not support config.json, use `Scan QR Code` instead.
 
