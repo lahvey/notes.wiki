@@ -22,3 +22,36 @@ $ easy_install supervisor
 $ yum install -y privoxy 
 # /etc/privoxy/config
 ```
+* [Supervisor Config](https://medium.com/@thangman22/how-to-control-your-deamon-with-supervisord-on-centos-4ec4658205bf)
+```shell
+$ echo_supervisord_conf > supervisord.conf
+$ vim supervisord.conf
+$ mv supervisord.conf /etc/
+```
+
+* supervisord.conf
+```conf
+:
+[include]
+files = /etc/supervisord.d/*.conf
+:
+```
+
+```shell
+$ mkdir /etc/supervisord.d/
+$ vim /etc/supervisord.d/shadowsocks.conf
+```
+
+* /etc/supervisord.d/shadowsocks.conf
+```conf
+[program:shadowsocks] 
+
+command=sslocal -c /etc/shadowsocks/config.json
+autorestart=true
+user=nobody
+```
+
+```shell
+$ supervisorctl reread
+$ supervisorctl add shadowsocks
+```
