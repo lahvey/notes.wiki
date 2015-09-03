@@ -59,3 +59,8 @@ user=nobody
 $ supervisorctl reread
 $ supervisorctl add shadowsocks
 ```
+
+After change /etc/shadowsocks/config.json
+```shell
+supervisorctl reload
+```
