@@ -62,5 +62,5 @@ $ supervisorctl add shadowsocks
 
 After change /etc/shadowsocks/config.json
 ```shell
-supervisorctl reload
+$ supervisorctl reload
 ```
