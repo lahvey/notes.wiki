@@ -14,6 +14,8 @@ Solution: set initial default value for the model.
 ```js
 $scope.type = 'a';
 ```
+* {{ variable }} double curly braces do not work
+If swig template is used, it should be conflict. Use ngBind or ngValue instead, or change swig tag.
 
 ### $scope.$watch
 [![The Three Watch Depths of AngularJS](http://teropa.info/images/angular_watch_depths.png)](http://teropa.info/blog/2014/01/26/the-three-watch-depths-of-angularjs.html)
