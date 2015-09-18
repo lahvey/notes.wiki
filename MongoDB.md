@@ -22,4 +22,5 @@ db.collectionName.remove({key : value}) |	will remove the documents matching the
 
 ### Backup & Restore
 * `mongodump -d dbName -o dir`
+* `mongodump --host 127.0.0.1 --db dbName -username userName --password userPass --out ./mongodump/dumpdb`
 * `mongorestore -d dbName dir/dbName`
