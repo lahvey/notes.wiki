@@ -6,6 +6,7 @@
 ### NPM
 * [publish modules](https://gist.github.com/coolaj86/1318304)
 * `--` lets you pass arguments through to package scripts, such as `npm run grunt -- --version`
+* [Shorthands](https://docs.npmjs.com/misc/config#shorthands-and-other-cli-niceties): `-S: --save`, `-D: --save-dev`
 
 ### pm2.forever
 ```
