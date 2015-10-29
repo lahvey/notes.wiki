@@ -16,6 +16,9 @@ $ which forever
 $ crontab -l [-u <user>]
 ```
 ```shell
+$ forever columns add dir
+```
+```shell
 $ npm install pm2 -g --unsafe-perm
 $ pm2 start app.js -x -- --prod
 ```
