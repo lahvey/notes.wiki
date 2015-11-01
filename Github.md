@@ -42,3 +42,6 @@ edit the commit message and push
 $ git commit --amend
 $ git push origin <branch> --force
 ```
+
+### Issues
+* If ssh is configured but still no permission, try `git remote set-url origin https://name:password@github.org/repo.git`
