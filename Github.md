@@ -44,4 +44,4 @@ $ git push origin <branch> --force
 ```
 
 ### Issues
-* If ssh is configured but still no permission, try `git remote set-url origin https://name:password@github.org/repo.git` or use git protocal: `git remote set-url origin git@github.com:user/repo.git`
+* If ssh is configured but still no permission, try `git remote set-url origin https://name:password@github.org/repo.git` or use git protocol: `git remote set-url origin git@github.com:user/repo.git`
