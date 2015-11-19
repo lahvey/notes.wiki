@@ -1,3 +1,11 @@
+### GFW
+* Preferences > Package Settings > Package Control > Settings – User
+```js
+{
+  "http_proxy": "http://proxy.domain.com:8080"
+}
+```
+
 ### Commands
 * Command+Shift+P -> Package Control
 * Command+P -> Quick Locate File
