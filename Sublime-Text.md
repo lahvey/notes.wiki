@@ -75,3 +75,6 @@
 * [Spacegray](http://kkga.github.io/spacegray/)
 * [Solarized](http://ethanschoonover.com/solarized/)
 * [Base16](https://github.com/chriskempson/base16-textmate)
+
+### Issues
+* [Fix high CPU usage](http://hampuspersson.se/2014/06/fix-high-cpu-usage-by-sublime-text)
