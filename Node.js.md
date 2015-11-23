@@ -9,6 +9,15 @@
 * [Shorthands](https://docs.npmjs.com/misc/config#shorthands-and-other-cli-niceties): `-S: --save`, `-D: --save-dev`
 * npm --proxy http://username:password@proxy-server install
 
+### Bower
+* Proxy
+```js
+{
+  "proxy":"http://<user>:<password>@<host>:<port>",
+  "https-proxy":"http://<user>:<password>@<host>:<port>"
+}
+```
+
 ### pm2.forever
 ```
 $ crontab -e [-u <user>]
