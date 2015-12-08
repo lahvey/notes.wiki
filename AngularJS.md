@@ -22,5 +22,5 @@ If swig template is used, it should be conflict. Use ngBind or ngValue instead, 
 [![The Three Watch Depths of AngularJS](http://teropa.info/images/angular_watch_depths.png)](http://teropa.info/blog/2014/01/26/the-three-watch-depths-of-angularjs.html)
 
 ### 
-* [ui-router debug](http://stackoverflow.com/questions/20745761/what-is-the-angular-ui-router-lifecycle-for-debugging-silent-errors/20786262#20786262)
+* [ui-router debug](http://stackoverflow.com/questions/20745761/what-is-the-angular-ui-router-lifecycle-for-debugging-silent-errors/20786262#20786262) - [debug in console](https://gist.github.com/stevermeister/aab6dcceff81b1449855)
 * [bind array to checkbox](http://stackoverflow.com/questions/14514461/how-can-angularjs-bind-to-list-of-checkbox-values)
