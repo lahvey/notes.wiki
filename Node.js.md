@@ -57,3 +57,4 @@ sails.config.views.locals = {
   description: 'site description'
 }
 ```
+* Waterline model promise method like save() must be followed with then(), otherwise it will not be executed.
