@@ -52,7 +52,8 @@ $ cat /proc/uptime| awk -F. '{run_days=$1 / 86400;run_hour=($1 % 86400)/3600;run
  *1 stat() "/root/public/" failed (13: Permission denied)
 ```
 * directory index of "/home/public/" is forbidden - [try_files](https://gist.github.com/lahvey/ffe269d7192e7a0061c4) works differently with Ubuntu, it tries $uri/ as listing directory instead of tring index files if no index files found. So should remove $uri/ if not needed.
-* [nginx WebSocket Proxy](https://github.com/nicokaiser/nginx-websocket-proxy)
+* [Nginx WebSocket Proxy](https://github.com/nicokaiser/nginx-websocket-proxy)
+* [Nginx Upgrade on Ubuntu](https://leftshift.io/upgrading-nginx-to-the-latest-version-on-ubuntu-servers)
 
 ### CentOS
 * Java upgrade - [Java7](http://tecadmin.net/steps-to-install-java-on-centos-5-6-or-rhel-5-6/)
