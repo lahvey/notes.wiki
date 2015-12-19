@@ -58,6 +58,18 @@ serverSlots1 = 32
 ```
 ```shell
 service polipo restart
+apt-get install supervisor
+vim /etc/supervisor/conf.d/shadowsocks.conf
+```
+```
+[program:shadowsocks]
+command=sslocal -c /etc/shadowsocks.json
+autorestart=true
+user=nobody
+```
+```shell
+service supervisor start
+supervisorctl reload
 ```
 
 ### CentOS 
