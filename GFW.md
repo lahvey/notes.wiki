@@ -19,6 +19,47 @@ forward-socks5 / 127.0.0.1:1080 .
 # enable-edit-actions 1
 ```
 
+### Ubuntu
+```shell
+apt-get install python-pip
+pip install shadowsocks
+vim /etc/shadowsocks.json
+```
+```js
+{
+    "server":"my_server_ip",
+    "server_port":8388,
+    "local_address": "127.0.0.1",
+    "local_port":1080,
+    "password":"mypassword",
+    "timeout":300,
+    "method":"aes-256-cfb",
+    "fast_open": false
+}
+```
+```shell
+sslocal -c /etc/shadowsocks.json -d start
+apt-get install polipo
+vim /etc/polipo/config
+```
+```
+proxyAddress = "0.0.0.0"
+proxyPort = 8123
+
+socksParentProxy = "127.0.0.1:1080"
+socksProxyType = socks5
+
+chunkHighMark = 50331648
+objectHighMark = 16384
+
+serverMaxSlots = 64
+serverSlots = 16
+serverSlots1 = 32
+```
+```shell
+service polipo restart
+```
+
 ### CentOS 
 ```shell
 $ pip install shadowsocks
