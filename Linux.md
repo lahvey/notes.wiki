@@ -44,6 +44,7 @@ $ cat /proc/uptime| awk -F. '{run_days=$1 / 86400;run_hour=($1 % 86400)/3600;run
 * `Move+B` - `cmd ◀opts◀` ([More](http://stackoverflow.com/questions/657130/fastest-ways-to-move-the-cursor-on-a-terminal-command-line))
 * 命令行代理：export http_proxy=http://your.proxy.server:port
 * curl -H "Content-Type: application/json" -X POST -d '{"username":"xyz"}' http://localhost:3000/api/login
+* `rsync -a src/ dst/` & `rm -rf src/`
 
 ### Nginx
 * CentOS - yum install http://nginx.org/packages/mainline/centos/6/x86_64/RPMS/nginx-1.9.2-1.el6.ngx.x86_64.rpm
