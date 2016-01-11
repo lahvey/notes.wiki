@@ -50,3 +50,6 @@ host    all             all             all                     md5
 ```shell
 $ service postgresql-9.4 start
 ```
+
+## Query
+* Select ARRAY of JSONB {field:[{value: 30}]} - `select * from table as t, jsonb_array_elements(t.field) as f where f->>'value' <= '10'`, see [StackOverflow](http://stackoverflow.com/questions/22736742/query-for-array-elements-inside-json-type)
