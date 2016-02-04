@@ -9,8 +9,11 @@ $ chkconfig postgresql-9.4 on
 ```
 ## Configuration
 ```shell
+$ sudo -u postgres psql postgres
+# \password
 $ sudo -u postgres psql
-$ su -u postgres
+# \password postgres
+$ su - postgres
 # psql
 # ALTER USER postgres WITH PASSWORD 'postgres';
 # show all;
