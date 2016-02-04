@@ -22,6 +22,8 @@ $ su - postgres
 # show hba_file;
 # select * from pg_shadow;
 ```
+* http://suite.opengeo.org/docs/latest/dataadmin/pgGettingStarted/firstconnect.html
+
 ### CentOS
 ```
 # /var/lib/pgsql/9.4/data/postgresql.conf
