@@ -41,7 +41,7 @@ log_filename = 'postgresql-%Y-%m-%d_%H%M%S.log'
 * [pg_hba.conf](http://www.postgresql.org/docs/9.4/interactive/auth-pg-hba-conf.html)
 * [CIDR/Netmask](https://www.ultratools.com/tools/netMask)
 ```shell
-# /var/lib/pgsql/9.4/data/pg_hba.conf
+# /etc/postgresql/9.4/main/pg_hba.conf
 host    all             all             127.0.0.1/32            md5
 host    all             all             all                     md5
 ```
@@ -49,6 +49,7 @@ host    all             all             all                     md5
 ## Operation
 ```shell
 $ service postgresql-9.4 start
+$ service postgresql start (Ubuntu)
 ```
 
 ## Query
