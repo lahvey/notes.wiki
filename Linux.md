@@ -2,6 +2,10 @@
 ```
 cat ~/.ssh/id_rsa.pub | ssh root@<host> "mkdir -p ~/.ssh;cat >> ~/.ssh/authorized_keys"
 ```
+```
+$ chmod 700 ~/.ssh
+$ chmod 600 ~/.ssh/authorized_keys
+```
 ### 查看系统版本
 ```shell
 cat /etc/issue
