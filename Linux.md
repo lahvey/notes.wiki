@@ -6,6 +6,11 @@ cat ~/.ssh/id_rsa.pub | ssh root@<host> "mkdir -p ~/.ssh;cat >> ~/.ssh/authorize
 $ chmod 700 ~/.ssh
 $ chmod 600 ~/.ssh/authorized_keys
 ```
+```
+name@ubuntu:~$ ssh -fCNR 2222:localhost:22 root@lodejs.org
+root@lodejs.org:~$ ssh -fCNL *:12222:localhost:2222 localhost
+me@local:~$ ssh -p 12222 name@lodejs.org
+```
 ### 查看系统版本
 ```shell
 cat /etc/issue
