@@ -6,10 +6,18 @@ cat ~/.ssh/id_rsa.pub | ssh root@<host> "mkdir -p ~/.ssh;cat >> ~/.ssh/authorize
 $ chmod 700 ~/.ssh
 $ chmod 600 ~/.ssh/authorized_keys
 ```
+
+[SSH Tunnel](https://segmentfault.com/a/1190000002718360) 
+[ssh-tunnel](http://superuser.com/questions/588591/how-to-make-ssh-tunnel-open-to-public) 
+[Reverse Tunnelling](http://askubuntu.com/questions/50064/reverse-port-tunnelling) 
+[SSH Tunneling](http://unix.stackexchange.com/questions/46235/how-does-reverse-ssh-tunneling-work) 
 ```
-name@ubuntu:~$ ssh -fCNR 2222:localhost:22 root@lodejs.org
-root@lodejs.org:~$ ssh -fCNL *:12222:localhost:2222 localhost
-me@local:~$ ssh -p 12222 name@lodejs.org
+root@server:~$ vim /etc/ssh/sshd_config
+GatewayPorts yes
+root@server:~$ sudo reload ssh
+name@client:~$ ssh -fCNR 2222:localhost:22 root@<server>
+// root@server:~$ ssh -fCNL *:12222:localhost:2222 localhost
+me@local:~$ ssh -p 2222 name@<server>
 ```
 ### 查看系统版本
 ```shell
