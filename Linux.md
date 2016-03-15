@@ -24,6 +24,7 @@ me@local:~$ ssh -p 2222 name@<server>
 cat /etc/issue
 cat /proc/version
 cat /proc/cpuinfo
+file /sbin/init #32bit/64bit
 uname －a
 getconf LONG_BIT
 lsb_release -a
