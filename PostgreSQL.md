@@ -59,3 +59,4 @@ $ service postgresql start (Ubuntu)
 
 ## Query
 * Select ARRAY of JSONB {field:[{value: 30}]} - `select * from table as t, jsonb_array_elements(t.field) as f where f->>'value' <= '10'`, see [StackOverflow](http://stackoverflow.com/questions/22736742/query-for-array-elements-inside-json-type)
+* Batch change owner: REASSIGN OWNED BY old_role [, ...] TO new_role
