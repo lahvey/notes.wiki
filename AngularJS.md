@@ -24,3 +24,11 @@ If swig template is used, it should be conflict. Use ngBind or ngValue instead, 
 ### 
 * [ui-router debug](http://stackoverflow.com/questions/20745761/what-is-the-angular-ui-router-lifecycle-for-debugging-silent-errors/20786262#20786262) - [debug in console](https://gist.github.com/stevermeister/aab6dcceff81b1449855)
 * [bind array to checkbox](http://stackoverflow.com/questions/14514461/how-can-angularjs-bind-to-list-of-checkbox-values)
+* ui-pagination always set to 1 when using ui-router, this is because total is set to 0 before http fetch is resolved, so should set page after the total is set.
+```js
+Resource.query($stateParams, function(resources, headers) {
+  $scope.resources = resources;
+  $scope.total = headers('Total');
+  $scope.page = $stateParams.page || 1;
+});
+```
