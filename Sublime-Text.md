@@ -37,7 +37,8 @@
 ### Plugins
 * [jsFormat](https://github.com/jdc0589/JsFormat)
 * [Git Gutter](http://www.jisaacks.com/gitgutter)
-* [SublimeLinter](http://sublimelinter.readthedocs.org/en/latest/index.html) / [jshint](https://github.com/SublimeLinter/SublimeLinter-jshint) / [jscs](http://jscs.info/) / [jsxhint](https://github.com/SublimeLinter/SublimeLinter-jsxhint) / [html-tidy](https://github.com/SublimeLinter/SublimeLinter-html-tidy)
+* [SublimeLinter](http://sublimelinter.readthedocs.org/en/latest/index.html) / [eslint](https://github.com/roadhump/SublimeLinter-eslint) / [jshint](https://github.com/SublimeLinter/SublimeLinter-jshint) / [jscs](http://jscs.info/) / [jsxhint](https://github.com/SublimeLinter/SublimeLinter-jsxhint) / [html-tidy](https://github.com/SublimeLinter/SublimeLinter-html-tidy)
+* [babel](https://github.com/babel/babel-sublime) `Preferences -> Color Scheme -> Babel`
 * [BracketHighlighter](https://github.com/facelessuser/BracketHighlighter)
 
 ***Note: Some plugins need restart to take effect.***
