@@ -58,14 +58,33 @@ $ service postgresql start (Ubuntu)
 ```
 
 ## Query
-* Select ARRAY of JSONB {field:[{value: 30}]} - `select * from table as t, jsonb_array_elements(t.field) as f where f->>'value' <= '10'`, see [StackOverflow](http://stackoverflow.com/questions/22736742/query-for-array-elements-inside-json-type)
-* Batch change owner sql: `REASSIGN OWNED BY old_role [, ...] TO new_role`, 
+### Select ARRAY of JSONB 
+`{field:[{value: 30}]}`
+```sql
+select * from table as t, jsonb_array_elements(t.field) as f where f->>'value' <= '10';
 ```
+see [StackOverflow](http://stackoverflow.com/questions/22736742/query-for-array-elements-inside-json-type)
+
+### Batch change owner
+```sql
+REASSIGN OWNED BY old_role [, ...] TO new_role`;
+```
+```bash
 $ export PGPASSWORD=<postgres password>
 $ for tbl in `psql -U postgres -qAt -c "select tablename from pg_tables where schemaname = 'public';" DB_NAME` ; do psql -U postgres -c "alter table \"$tbl\" owner to NEW_OWNER" DB_NAME ; done
 ```
 see [StackOverflow](http://stackoverflow.com/questions/1348126/modify-owner-on-all-tables-simultaneously-in-postgresql)
-* Select from json: `SELECT * FROM public."TABLE_NAME" WHERE (json->>'attr') is null LIMIT 1`;
+
+### Copy DB
+```
+CREATE DATABASE <NEW_DB> WITH TEMPLATE "<OLD_DB>" OWNER <OWNER>;
+```
+see [StackOverflow](http://stackoverflow.com/questions/876522/creating-a-copy-of-a-database-in-postgresql)
+
+### Select from json
+```sql
+SELECT * FROM public."TABLE_NAME" WHERE (json->>'attr') is null LIMIT 1;
+```
 
 ## Issue
 * `psql: FATAL:  no pg_hba.conf entry for host "[local]", user "root", database "DB_NAME", SSL off`, Most of the time the db user should be specified, such as `psql -U postgres`, otherwise add `local all all trust` to pg_hba.conf and restart.
