@@ -66,3 +66,6 @@ $ for tbl in `psql -U postgres -qAt -c "select tablename from pg_tables where sc
 ```
 see [StackOverflow](http://stackoverflow.com/questions/1348126/modify-owner-on-all-tables-simultaneously-in-postgresql)
 * Select from json: `SELECT * FROM public."TABLE_NAME" WHERE (json->>'attr') is null LIMIT 1`;
+
+## Issue
+* `psql: FATAL:  no pg_hba.conf entry for host "[local]", user "root", database "DB_NAME", SSL off`, Most of the time the db user should be specified, such as `psql -U postgres`, otherwise add `local all all trust` to pg_hba.conf and restart.
