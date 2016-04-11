@@ -32,7 +32,7 @@ log_directory = 'pg_log'
 log_filename = 'postgresql-%a.log'
 ```
 ### Ubuntu
-* config - `/etc/postgresql/9.4/main/pg_hba.conf`
+* config - `/etc/postgresql/9.4/main/postgresql.conf`
 * data - `/var/lib/postgresql/9.4/main`
 * locale - `en_US.UTF-8`
 * port - `5432`
