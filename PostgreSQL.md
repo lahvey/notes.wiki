@@ -81,6 +81,8 @@ CREATE DATABASE <NEW_DB> WITH TEMPLATE "<OLD_DB>" OWNER <OWNER>;
 ```
 see [StackOverflow](http://stackoverflow.com/questions/876522/creating-a-copy-of-a-database-in-postgresql)
 
+Mac DB Dump & Restore: `xzcat data.xz | /Library/PostgreSQL/9.4/bin/psql -U USER -d DB_NAME`
+
 ### Select from json
 ```sql
 SELECT * FROM public."TABLE_NAME" WHERE (json->>'attr') is null LIMIT 1;
