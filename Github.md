@@ -16,6 +16,7 @@ $ git push origin master
 ```
 
 ### Skill
+* `git config --global http.proxy http://proxy-server:port` (will save to ~/.gitconfig)
 * [GitFlow笔记](https://github.com/xirong/my-git)
 * 在URL中添加?w=1就可以在显示diff时忽略空格
 * Todo
