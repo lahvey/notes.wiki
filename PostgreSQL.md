@@ -57,6 +57,15 @@ $ service postgresql-9.4 start
 $ service postgresql start (Ubuntu)
 ```
 
+## Mac
+```sql
+select name, setting from pg_settings where name = 'data_directory'
+```
+```shell
+$ cd /Library/PostgreSQL/9.4/bin/
+$ sudo -u postgres /Library/PostgreSQL/9.4/bin/pg_ctl start -D "/Library/PostgreSQL/9.4/data"
+```
+
 ## Query
 ### Select ARRAY of JSONB 
 `{field:[{value: 30}]}`
