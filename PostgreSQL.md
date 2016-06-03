@@ -58,6 +58,7 @@ $ service postgresql start (Ubuntu)
 ```
 
 ## Mac
+* `/Library/PostgreSQL/9.4/data/pg_hba.conf`
 ```sql
 select name, setting from pg_settings where name = 'data_directory'
 ```
