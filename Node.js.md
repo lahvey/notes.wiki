@@ -17,6 +17,7 @@
   "https-proxy":"http://<user>:<password>@<host>:<port>"
 }
 ```
+* Show .bowerrc config `node -e "console.log(require('bower-config').read('.'))"`
 
 ### pm2.forever
 ```
