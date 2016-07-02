@@ -79,6 +79,7 @@ $ cat /proc/uptime| awk -F. '{run_days=$1 / 86400;run_hour=($1 % 86400)/3600;run
 ```
 * directory index of "/home/public/" is forbidden - [try_files](https://gist.github.com/lahvey/ffe269d7192e7a0061c4) works differently with Ubuntu, it tries $uri/ as listing directory instead of tring index files if no index files found. So should remove $uri/ if not needed.
 * [Nginx WebSocket Proxy](https://github.com/nicokaiser/nginx-websocket-proxy)
+* [Nginx Install on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-14-04-lts)
 * [Nginx Upgrade on Ubuntu](https://leftshift.io/upgrading-nginx-to-the-latest-version-on-ubuntu-servers)
 
 ### CentOS
