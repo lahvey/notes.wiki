@@ -1,6 +1,12 @@
 ### SSH
+[Best Practice](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04)
 ```
-cat ~/.ssh/id_rsa.pub | ssh root@<host> "mkdir -p ~/.ssh;cat >> ~/.ssh/authorized_keys"
+# Option 1
+$ cat ~/.ssh/id_rsa.pub | ssh root@<host> "mkdir -p ~/.ssh;cat >> ~/.ssh/authorized_keys"
+
+# Option 2
+$ brew install ssh-copy-id # For Mac
+$ ssh-copy-id demo@SERVER_IP_ADDRESS
 ```
 ```
 $ chmod 700 ~/.ssh
