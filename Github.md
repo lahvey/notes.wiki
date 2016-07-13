@@ -28,7 +28,7 @@ $ git push origin master
  3. $HOME/.config/git/ignore (core.excludesFile in ~/.gitconfig as default)
 * [Tags](http://stackoverflow.com/questions/5195859/push-a-tag-to-a-remote-repository-using-git)
 ```bash
-$ git tag -a v1.0 -m "Version 1.0 Stable"
+$ git tag -a v1.0 [branch_name|sha1] -m "Version 1.0 Stable"
 $ git push --follow-tags | git push --tags
 $ git tag -d v1.0 #删除 
 $ git push origin :v1.0
