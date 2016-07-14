@@ -93,6 +93,8 @@ see [StackOverflow](http://stackoverflow.com/questions/876522/creating-a-copy-of
 
 Mac DB Dump & Restore: `xzcat data.xz | /Library/PostgreSQL/9.4/bin/psql -U USER -d DB_NAME`
 
+Backup & Restore: http://postgresguide.com/utilities/backup-restore.html
+
 ### Select from json
 ```sql
 SELECT * FROM public."TABLE_NAME" WHERE (json->>'attr') is null LIMIT 1;
