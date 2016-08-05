@@ -2,6 +2,9 @@
 * [Merge Tool](http://git-scm.com/docs/git-mergetool) [GUI](http://www.gitguys.com/topics/merging-with-a-gui/)
 * git mergetool -t diffmerge/kdiff3/meld
 
+### Revert & Reset
+* [Reverting The Working Copy to an Older Commit](http://stackoverflow.com/questions/4114095/how-to-revert-git-repository-to-a-previous-commit#answer-12049323)
+
 ### Rebase
 * [Rebase](https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request)
 * git reset --hard &lt;sha1-commit-id&gt;|HEAD|HEAD~1|HEAD~n [Stack Overflow](http://stackoverflow.com/questions/1338728/delete-commits-from-a-branch-in-git)
