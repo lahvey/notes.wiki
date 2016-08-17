@@ -65,6 +65,16 @@
 }
 ```
 ```javascript
+// SublimeLinter.sublime-settings
+"paths": {
+    "linux": [],
+    "osx": [
+        "/Users/loulin/.nvm/versions/node/v6.2.0/bin"
+    ],
+    "windows": []
+},
+```
+```javascript
 // .jscsrc options
 {
       "preset": "airbnb",
