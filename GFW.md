@@ -1,3 +1,12 @@
+## SSH Tunnel as Socks Proxy
+* [Setup](https://www.linode.com/docs/networking/ssh/setting-up-an-ssh-tunnel-with-your-linode-for-safe-browsing)
+* `ssh -D 1080 user@host.domain` - run the SOCKS server on local port 1080
+
+## Squid Proxy
+* [Setup](https://www.linode.com/docs/networking/squid/squid-http-proxy-ubuntu-12-04)
+* "Connection Refused" - comment `http_access deny all`
+* "DNS Error" - [Config DNS Server](http://www.alidns.com/setup/#linux)
+
 ## PAC Script
 * [gfwlist](https://github.com/gfwlist/gfwlist)
 * [genpac](https://github.com/JinnLynn/genpac)
