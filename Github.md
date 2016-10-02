@@ -1,11 +1,6 @@
 ### GFW
-* `git config http.proxy http://<domain|ip>:<port>`
-* or add http config in `.git/config`
-```
-[http]
-         proxy = http://<domain|ip>:<port>
-```
-* For global, set `git config --global` ...
+* Set local: `git config http.proxy http://<domain|ip>:<port>`, will be saved in `.git/config`
+* Set global: `git config --global` ..., will be saved in `~/.gitconfig`
 * Remove proxy: `git config --unset http.proxy`
 * Check proxy: `git config --get http.proxy`
 
@@ -30,7 +25,6 @@ $ git push origin master
 ```
 
 ### Skill
-* `git config --global http.proxy http://proxy-server:port` (will save to ~/.gitconfig)
 * [GitFlow笔记](https://github.com/xirong/my-git)
 * 在URL中添加?w=1就可以在显示diff时忽略空格
 * Todo
