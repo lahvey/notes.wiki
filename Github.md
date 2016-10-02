@@ -1,3 +1,14 @@
+### GFW
+* `git config http.proxy http://<domain|ip>:<port>`
+* or add http config in `.git/config`
+```
+[http]
+         proxy = http://<domain|ip>:<port>
+```
+* For global, set `git config --global` ...
+* Remove proxy: `git config --unset http.proxy`
+* Check proxy: `git config --get http.proxy`
+
 ### Merge 
 * [Merge Tool](http://git-scm.com/docs/git-mergetool) [GUI](http://www.gitguys.com/topics/merging-with-a-gui/)
 * git mergetool -t diffmerge/kdiff3/meld
