@@ -7,7 +7,7 @@
 * 显示隐藏文件：defaults write com.apple.finder AppleShowAllFiles -bool true/false
 * ALL_PROXY=socks5://127.0.0.1:1080 sudo brew update
 
-### 快捷键
+### [快捷键](http://www.danrodney.com/mac/)
 * Delete =删除光标前一个字符；
 * Fn+Delete=删除光标后一个字符；
 * Fn+L/R = Page Top/Bottom
