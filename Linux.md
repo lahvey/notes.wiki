@@ -1,3 +1,8 @@
+### GFW
+* `ALL_PROXY=socks5://127.0.0.1:1080 <command>`
+* `HTTP_PROXY=http://server:port <command>`
+* `export http_proxy=http://your.proxy.server:port && <command>`
+
 ### SSH
 [Best Practice](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04)
 ```
@@ -67,7 +72,6 @@ $ cat /proc/uptime| awk -F. '{run_days=$1 / 86400;run_hour=($1 % 86400)/3600;run
 * `Ctrl+E` - `cmd opts😄`
 * `Move+F` - `cmd ▶opts▶` (Terminal->Preferences->Profiles->Keyboard->Use Option as Meta Key)
 * `Move+B` - `cmd ◀opts◀` ([More](http://stackoverflow.com/questions/657130/fastest-ways-to-move-the-cursor-on-a-terminal-command-line))
-* 命令行代理：export http_proxy=http://your.proxy.server:port
 * curl -H "Content-Type: application/json" -X POST -d '{"username":"xyz"}' http://localhost:3000/api/login
 * `rsync -a src/ dst/` & `rm -rf src/`
 
