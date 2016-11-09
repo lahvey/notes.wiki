@@ -3,6 +3,10 @@
 * node-debug
 * node-debug $(which gulp)
 
+### NVM
+* https://github.com/creationix/nvm
+* NVM_NODEJS_ORG_MIRROR=https://npm.taobao.org/mirrors/node 
+
 ### NPM
 * [publish modules](https://gist.github.com/coolaj86/1318304)
 * `--` lets you pass arguments through to package scripts, such as `npm run grunt -- --version`
