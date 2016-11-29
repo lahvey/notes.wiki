@@ -8,6 +8,20 @@
 * [Merge Tool](http://git-scm.com/docs/git-mergetool) [GUI](http://www.gitguys.com/topics/merging-with-a-gui/)
 * git mergetool -t diffmerge/kdiff3/meld
 
+### SSH Keys
+Multiple SSH Keys for deployment:
+```
+Host a.github.com
+    Hostname github.com
+    IdentityFile ~/.ssh/id_rsa
+Host b.github.com
+    Hostname github.com
+    IdentityFile ~/.ssh/id_rsa-b
+```
+```
+$ git clone git@b.github.com:lahvey/b.git
+```
+
 ### Revert & Reset
 * [Reverting The Working Copy to an Older Commit](http://stackoverflow.com/questions/4114095/how-to-revert-git-repository-to-a-previous-commit#answer-12049323)
 
