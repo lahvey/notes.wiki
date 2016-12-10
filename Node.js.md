@@ -1,3 +1,4 @@
+### [Npm, Bower, Git, and Bash Proxy Configurations](http://digitaldrummerj.me/proxy-configurations/)
 ### [Node Inspector](https://github.com/node-inspector)
 * If not work, reinstall.
 * node-debug
