@@ -1,4 +1,5 @@
 ### Issues
+* [A way to detect if Angular finished rendering of HTML DOM](https://github.com/angular/angular.js/issues/734)
 * ngOptions does not select promise resolved value
 http://stackoverflow.com/questions/28805379/ng-options-not-selecting-last-item-in-option-array
 ```html
