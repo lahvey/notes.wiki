@@ -93,6 +93,10 @@ see [StackOverflow](http://stackoverflow.com/questions/876522/creating-a-copy-of
 
 Mac DB Dump & Restore: `xzcat data.xz | /Library/PostgreSQL/9.4/bin/psql -U USER -d DB_NAME`
 
+```bash
+$ pg_restore -Fc -d DB_NAME -h 127.0.0.1 -U USER -O /tmp/db.backup # use -O to ignore role mismatch
+```
+
 Backup & Restore: http://postgresguide.com/utilities/backup-restore.html
 
 ### Select from json
