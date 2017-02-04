@@ -77,7 +77,7 @@ see [StackOverflow](http://stackoverflow.com/questions/22736742/query-for-array-
 
 ### Batch change owner
 ```sql
-REASSIGN OWNED BY old_role [, ...] TO new_role`;
+REASSIGN OWNED BY old_role [, ...] TO new_role;
 ```
 ```bash
 $ export PGPASSWORD=<postgres password>
