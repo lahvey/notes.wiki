@@ -67,3 +67,10 @@ sails.config.views.locals = {
 
 ### Sequelize
 * If model definition uses another Sequelize module(required from another space), the type system will corrupt, such as losing jsonb constructor.
+
+```js
+// where example
+sequelize.where(sequelize.literal('jsonb_typeof(field->\'value\')'), '=', 'string')
+sequelize.where(sequelize.literal('field'), '?', 'property')
+sequelize.where(sequelize.fn('length', sequelize.literal('"user"#>>\'{contact,phone}\'')), { $eq: 11 })
+```
