@@ -52,6 +52,6 @@ fi
 
 ### Push
 ```shell
-$ curl -d '{"aps":{"alert":"Hi!","sound":"default"}}' --cert <your_cert.pem>:<password> -H "apn/api.development.push.apple.com/3/device/<device_token>
+$ curl -d '{"aps":{"alert":"Hi!","sound":"default"}}' --cert <your_cert.pem>:<password> -H "apns-priority:10" -H "apns-topic:<bundle_id>" --http2 https://api.development.push.apple.com/3/device/<device_token>
 ```
 * [Using cURL with HTTP/2 on Mac OS X](https://simonecarletti.com/blog/2016/01/http2-curl-macosx/)
