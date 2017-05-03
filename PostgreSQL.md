@@ -67,29 +67,9 @@ $ cd /Library/PostgreSQL/9.4/bin/
 $ sudo -u postgres /Library/PostgreSQL/9.4/bin/pg_ctl start -D "/Library/PostgreSQL/9.4/data"
 ```
 
-## Query
-### Select ARRAY of JSONB 
-`{field:[{value: 30}]}`
-```sql
-select * from table as t, jsonb_array_elements(t.field) as f where f->>'value' <= '10';
-```
-see [StackOverflow](http://stackoverflow.com/questions/22736742/query-for-array-elements-inside-json-type)
+## [Snippet](https://gist.github.com/lahvey/a510e777b9ec92b6463bc9f2faa61a7b)
 
-### Batch change owner
-```sql
-REASSIGN OWNED BY old_role [, ...] TO new_role;
-```
-```bash
-$ export PGPASSWORD=<postgres password>
-$ for tbl in `psql -U postgres -qAt -c "select tablename from pg_tables where schemaname = 'public';" DB_NAME` ; do psql -U postgres -c "alter table \"$tbl\" owner to NEW_OWNER" DB_NAME ; done
-```
-see [StackOverflow](http://stackoverflow.com/questions/1348126/modify-owner-on-all-tables-simultaneously-in-postgresql)
-
-### Copy DB
-```
-CREATE DATABASE <NEW_DB> WITH TEMPLATE "<OLD_DB>" OWNER <OWNER>;
-```
-see [StackOverflow](http://stackoverflow.com/questions/876522/creating-a-copy-of-a-database-in-postgresql)
+### Backup & Restore
 
 Mac DB Dump & Restore: `xzcat data.xz | /Library/PostgreSQL/9.4/bin/psql -U USER -d DB_NAME`
 
@@ -97,12 +77,7 @@ Mac DB Dump & Restore: `xzcat data.xz | /Library/PostgreSQL/9.4/bin/psql -U USER
 $ pg_restore -Fc -d DB_NAME -h 127.0.0.1 -U USER -O /tmp/db.backup # use -O to ignore role mismatch
 ```
 
-Backup & Restore: http://postgresguide.com/utilities/backup-restore.html
-
-### Select from json
-```sql
-SELECT * FROM public."TABLE_NAME" WHERE (json->>'attr') is null LIMIT 1;
-```
+See: http://postgresguide.com/utilities/backup-restore.html
 
 ## Issue
 * `psql: FATAL:  no pg_hba.conf entry for host "[local]", user "root", database "DB_NAME", SSL off`, Most of the time the db user should be specified, such as `psql -U postgres`, otherwise add `local all all trust` to pg_hba.conf and restart.
