@@ -83,7 +83,7 @@ $ cat /proc/uptime| awk -F. '{run_days=$1 / 86400;run_hour=($1 % 86400)/3600;run
 * [Nginx Install on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-14-04-lts)
 * [Nginx Upgrade on Ubuntu](https://leftshift.io/upgrading-nginx-to-the-latest-version-on-ubuntu-servers)
 * [Nginx configuration for Mac OS X with Homebrew, using sites-enabled directory.](https://gist.github.com/jimothyGator/5436538)
-* If browser forces subdomain to use https, add `add_header Strict-Transport-Security: max-age=31536000` in the top level ssl config, see [HTTP Strict Transport Security Cheat Sheet](https://www.owasp.org/index.php/HTTP_Strict_Transport_Security_Cheat_Sheet)
+* If browser forces subdomain to use https, add `add_header Strict-Transport-Security: max-age=31536000` or remove `includeSubdomains` in the top level ssl config, see [HTTP Strict Transport Security Cheat Sheet](https://www.owasp.org/index.php/HTTP_Strict_Transport_Security_Cheat_Sheet). Go to `chrome://net-internals/#hsts` to remove HSTS cache
 
 ### CentOS
 * Java upgrade - [Java7](http://tecadmin.net/steps-to-install-java-on-centos-5-6-or-rhel-5-6/)
