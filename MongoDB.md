@@ -22,6 +22,7 @@ db.createUser(userObj) | `db.createUser({user:'admin',pwd:'123456',roles:['root'
 * /etc/mongod.conf
 * /etc/init/mongod.conf
 * mongod --config /etc/mongodb.conf
+* sudo chown -R mongodb:mongodb /data/db (For: Unable to create/open lock file: /data/mongod.lock errno:13 Permission denied)
 
 ### Backup & Restore
 * `mongodump -d dbName -o dir`
