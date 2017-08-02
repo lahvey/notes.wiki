@@ -15,6 +15,8 @@ db.collectionName.update({condition : value}, {$set : {key:value}}, {upsert : tr
 db.collectionName.remove({}) |	will remove all the documents in that collection
 db.collectionName.remove({key : value}) |	will remove the documents matching the condition
 db.dropDatabase() | drop database, should `use dbName` first; command: `mongo dbName --eval "db.dropDatabase()"`
+db.dropUser('user') | remove database user after `use db`
+db.createUser(userObj) | `db.createUser({user:'admin',pwd:'123456',roles:['root']})`
 
 ### [Config](http://docs.mongodb.org/manual/reference/configuration-options/) / [Options](http://docs.mongodb.org/manual/reference/program/mongod/)
 * /etc/mongod.conf
