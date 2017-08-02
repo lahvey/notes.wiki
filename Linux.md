@@ -30,6 +30,14 @@ name@client:~$ ssh -fCNR 2222:localhost:22 root@<server>
 // root@server:~$ ssh -fCNL *:12222:localhost:2222 localhost
 me@local:~$ ssh -p 2222 name@<server>
 ```
+
+* Keep Alive on client (`~/.ssh/config`)
+```
+Host *
+ServerAliveInterval 60
+```
+See: https://yq.aliyun.com/articles/86380
+
 ### 查看系统版本
 ```shell
 cat /etc/issue
