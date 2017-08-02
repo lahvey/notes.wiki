@@ -16,7 +16,13 @@ db.collectionName.remove({}) |	will remove all the documents in that collection
 db.collectionName.remove({key : value}) |	will remove the documents matching the condition
 db.dropDatabase() | drop database, should `use dbName` first; command: `mongo dbName --eval "db.dropDatabase()"`
 db.dropUser('user') | remove database user after `use db`
-db.createUser(userObj) | `db.createUser({user:'admin',pwd:'123456',roles:['root']})`
+db.createUser(userObj) | `db.createUser({user:'admin',pwd:'123456',roles:['root']})`, `dbOwner` for database user
+
+### Security
+* [Create User](https://docs.mongodb.com/manual/tutorial/enable-authentication/)
+* [User Roles](https://docs.mongodb.com/manual/reference/built-in-roles/)
+* `bindIp: 127.0.0.1,10.x.x.x` **(Only for local ip)**
+* security:\n  `authorization: enabled`
 
 ### [Config](http://docs.mongodb.org/manual/reference/configuration-options/) / [Options](http://docs.mongodb.org/manual/reference/program/mongod/)
 * /etc/mongod.conf
