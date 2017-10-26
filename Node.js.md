@@ -13,6 +13,8 @@
 * `--` lets you pass arguments through to package scripts, such as `npm run grunt -- --version`
 * [Shorthands](https://docs.npmjs.com/misc/config#shorthands-and-other-cli-niceties): `-S: --save`, `-D: --save-dev`
 * npm --proxy http://username:password@proxy-server install
+* npm config set registry https://registry.npmjs.org/
+* npm config set registry https://registry.npm.taobao.org
 
 ### Bower
 * Proxy
