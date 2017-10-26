@@ -4,7 +4,7 @@
 * node-debug
 * node-debug $(which gulp)
 
-### NVM
+### [NVM](https://github.com/creationix/nvm#listing-versions)
 * https://github.com/creationix/nvm
 * NVM_NODEJS_ORG_MIRROR=https://npm.taobao.org/mirrors/node 
 
