@@ -7,7 +7,7 @@
 * "Connection Refused" - comment `http_access deny all`
 * "DNS Error" - [Config DNS Server](http://www.alidns.com/setup/#linux)
 
-### HaProxy
+## HaProxy
 * not start on Ubuntu: set `ENABLED=1` in `/etc/default/haproxy`
 
 ## PAC Script
