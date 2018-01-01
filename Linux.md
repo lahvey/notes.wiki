@@ -39,16 +39,17 @@ ServerAliveInterval 60
 See: https://yq.aliyun.com/articles/86380
 
 ### 查看系统版本
-```shell
-cat /etc/redhat-release #CentOS
-cat /etc/issue
-cat /proc/version
-cat /proc/cpuinfo
-file /sbin/init #32bit/64bit
-uname -a
-getconf LONG_BIT
-lsb_release -a
+```bash
+$ cat /etc/redhat-release #CentOS
+$ cat /etc/issue
+$ cat /proc/version
+$ cat /proc/cpuinfo
+$ file /sbin/init #32bit/64bit
+$ uname -a
+$ getconf LONG_BIT
+$ lsb_release -a
 ```
+* [Update kernel](https://www.cyberciti.biz/faq/installing-latest-stable-mainline-linux-kernel-on-ubuntu-with-apt-get/)
 
 ### 查看启动登录日志
 ```
