@@ -68,12 +68,5 @@ sails.config.views.locals = {
 ```
 * Waterline model promise method like save() must be followed with then(), otherwise it will not be executed.
 
-### Sequelize
+### [Sequelize](https://gist.github.com/lahvey/5134ebe39c6e0ddf2d5db4c505842f6c)
 * If model definition uses another Sequelize module(required from another space), the type system will corrupt, such as losing jsonb constructor.
-
-```js
-// where example
-sequelize.where(sequelize.literal('jsonb_typeof(field->\'value\')'), '=', 'string')
-sequelize.where(sequelize.literal('field'), '?', 'property')
-sequelize.where(sequelize.fn('length', sequelize.literal('"user"#>>\'{contact,phone}\'')), { $eq: 11 })
-```
