@@ -18,7 +18,7 @@ db.dropDatabase() | drop database, should `use dbName` first; command: `mongo db
 db.dropUser('user') | remove database user after `use db`
 db.createUser(userObj) | `db.createUser({user:'admin',pwd:'123456',roles:['root']})`, `dbOwner` for database user
 
-###
+### Shell
 * mongo host:port/database -u username -p password
 
 ### Security
