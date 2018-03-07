@@ -19,7 +19,8 @@ db.dropUser('user') | remove database user after `use db`
 db.createUser(userObj) | `db.createUser({user:'admin',pwd:'123456',roles:['root']})`, `dbOwner` for database user
 
 ### Shell
-* mongo host:port/database -u username -p password
+* `mongo host:port/database -u username -p password`
+* `mongo -u username -p password database`
 
 ### Security
 * [Create User](https://docs.mongodb.com/manual/tutorial/enable-authentication/)
