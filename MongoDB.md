@@ -37,3 +37,11 @@ db.createUser(userObj) | `db.createUser({user:'admin',pwd:'123456',roles:['root'
 * `mongodump -d dbName -o dir`
 * `mongodump --host 127.0.0.1 --db dbName -username userName --password userPass --out ./mongodump/dumpdb`
 * `mongorestore -d dbName dir/dbName`
+```shell
+dbs=( db1 db2 )
+
+for db in ${dbs[@]}
+do
+  mongodump -d $db
+done
+```
