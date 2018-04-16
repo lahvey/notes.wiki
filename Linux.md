@@ -39,20 +39,19 @@ ServerAliveInterval 60
 See: https://yq.aliyun.com/articles/86380
 
 ### 查看系统版本
-```bash
-$ cat /etc/redhat-release #CentOS
-$ cat /etc/issue
-$ cat /proc/version
-$ cat /proc/cpuinfo
-$ file /sbin/init #32bit/64bit
-$ uname -a
-$ getconf LONG_BIT
-$ lsb_release -a
-```
+
+* `cat /etc/redhat-release` #CentOS
+* `cat /etc/issue`
+* **`cat /proc/version`**
+* `cat /proc/cpuinfo`
+* `file /sbin/init` #32bit/64bit
+* **`uname -a`** or **`uname -sr`**
+* `getconf LONG_BIT`
+* `lsb_release -a`
 * [Update kernel](https://www.cyberciti.biz/faq/installing-latest-stable-mainline-linux-kernel-on-ubuntu-with-apt-get/)
 
 ### 查看启动登录日志
-```
+
 * uptime
 * cat /proc/uptime
 $ date -d "$(awk -F. '{print $1}' /proc/uptime) second ago" +"%Y-%m-%d %H:%M:%S"
@@ -60,7 +59,7 @@ $ cat /proc/uptime| awk -F. '{run_days=$1 / 86400;run_hour=($1 % 86400)/3600;run
 * last //显示用户的登录记录
 * lastlog
 * tune2fs -l /dev/sb1*  | grep 'Filesystem created:' // 文件系统创建时间
-```
+
 ### linux日志文件说明
 * /var/log/message 系统启动后的信息和错误日志，是Red Hat Linux中最常用的日志之一
 * /var/log/secure 与安全相关的日志信息
