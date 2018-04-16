@@ -48,7 +48,12 @@ See: https://yq.aliyun.com/articles/86380
 * **`uname -a`** or **`uname -sr`**
 * `getconf LONG_BIT`
 * `lsb_release -a`
+
+### 升级
+
 * [Update kernel](https://www.cyberciti.biz/faq/installing-latest-stable-mainline-linux-kernel-on-ubuntu-with-apt-get/)
+* `sudo apt-get update && sudo apt-get upgrade`
+* `sudo apt-get update && sudo apt-get dist-upgrade` [askubuntu.com](https://askubuntu.com/questions/222348/what-does-sudo-apt-get-update-do)
 
 ### 查看启动登录日志
 
