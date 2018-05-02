@@ -9,6 +9,7 @@
 2. Visit http://ssl.charles/
 3. Download `downloadfile.crt`
 4. WIFI Setting → Advanced settings → Install certificates -> Select `downloadfile.crt` to install
+5. `No certificate to install` - Use Chrome to download certificate and install
 
 ### On iOS
 1. Connect to Charles via http proxy
