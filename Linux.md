@@ -84,12 +84,20 @@ $ cat /proc/uptime| awk -F. '{run_days=$1 / 86400;run_hour=($1 % 86400)/3600;run
 * `pgrep -l node`
 * `ps auxf | grep nginx`
 * `lsof -p <pid>` # list open files
+* `rsync -a src/ dst/` & `rm -rf src/`
+
+命令行快捷键
 * `Ctrl+A` - `😄cmd opts`
 * `Ctrl+E` - `cmd opts😄`
 * `Move+F` - `cmd ▶opts▶` (Terminal->Preferences->Profiles->Keyboard->Use Option as Meta Key)
 * `Move+B` - `cmd ◀opts◀` ([More](http://stackoverflow.com/questions/657130/fastest-ways-to-move-the-cursor-on-a-terminal-command-line))
+
+命令行提交
 * curl -H "Content-Type: application/json" -X POST -d '{"username":"xyz"}' http://localhost:3000/api/login
-* `rsync -a src/ dst/` & `rm -rf src/`
+
+远程端口是否开启
+* `nc -w 10 <host> <port> && echo ok || echo no`
+* `telnet <host> <port>`
 
 ### Nginx
 * CentOS - yum install http://nginx.org/packages/mainline/centos/6/x86_64/RPMS/nginx-1.9.2-1.el6.ngx.x86_64.rpm
