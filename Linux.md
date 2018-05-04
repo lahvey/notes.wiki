@@ -66,22 +66,22 @@ See: https://yq.aliyun.com/articles/86380
 
 ### 查看启动登录日志
 
-* uptime
-* cat /proc/uptime
-$ date -d "$(awk -F. '{print $1}' /proc/uptime) second ago" +"%Y-%m-%d %H:%M:%S"
-$ cat /proc/uptime| awk -F. '{run_days=$1 / 86400;run_hour=($1 % 86400)/3600;run_minute=($1 % 3600)/60;run_second=$1 % 60;printf("系统已运行：%d天%d时%d分%d秒",run_days,run_hour,run_minute,run_second)}'
-* last //显示用户的登录记录
-* lastlog
-* tune2fs -l /dev/sb1*  | grep 'Filesystem created:' // 文件系统创建时间
+* `uptime`
+* `cat /proc/uptime`
+$ `date -d "$(awk -F. '{print $1}' /proc/uptime) second ago" +"%Y-%m-%d %H:%M:%S"`
+$ `cat /proc/uptime| awk -F. '{run_days=$1 / 86400;run_hour=($1 % 86400)/3600;run_minute=($1 % 3600)/60;run_second=$1 % 60;printf("系统已运行：%d天%d时%d分%d秒",run_days,run_hour,run_minute,run_second)}'`
+* `last` //显示用户的登录记录
+* `lastlog`
+* `tune2fs -l /dev/sb1*  | grep 'Filesystem created:'` // 文件系统创建时间
 
 ### linux日志文件说明
-* /var/log/message 系统启动后的信息和错误日志，是Red Hat Linux中最常用的日志之一
-* /var/log/secure 与安全相关的日志信息
-* /var/log/maillog 与邮件相关的日志信息
-* /var/log/cron 与定时任务相关的日志信息
-* /var/log/spooler 与UUCP和news设备相关的日志信息
-* /var/log/boot.log 守护进程启动和停止相关的日志消息
-* /var/log/wtmp 该日志文件永久记录每个用户登录、注销及系统的启动、停机的事件
+* `/var/log/message` 系统启动后的信息和错误日志，是Red Hat Linux中最常用的日志之一
+* `/var/log/secure` 与安全相关的日志信息
+* `/var/log/maillog` 与邮件相关的日志信息
+* `/var/log/cron` 与定时任务相关的日志信息
+* `/var/log/spooler` 与UUCP和news设备相关的日志信息
+* `/var/log/boot.log` 守护进程启动和停止相关的日志消息
+* `/var/log/wtmp` 该日志文件永久记录每个用户登录、注销及系统的启动、停机的事件
 
 ### [打包解压](http://www.haojifang.cn/linux-tar-gzip.html)
 * zip - `tar -zcvf /tmp/etc.tar.gz /etc`
@@ -100,7 +100,7 @@ $ cat /proc/uptime| awk -F. '{run_days=$1 / 86400;run_hour=($1 % 86400)/3600;run
 * `Move+B` - `cmd ◀opts◀` ([More](http://stackoverflow.com/questions/657130/fastest-ways-to-move-the-cursor-on-a-terminal-command-line))
 
 命令行提交
-* curl -H "Content-Type: application/json" -X POST -d '{"username":"xyz"}' http://localhost:3000/api/login
+* `curl -H "Content-Type: application/json" -X POST -d '{"username":"xyz"}' http://localhost:3000/api/login`
 
 远程端口是否开启
 * `nc -w 10 <host> <port> && echo ok || echo no`
