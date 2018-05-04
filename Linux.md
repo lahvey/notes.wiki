@@ -49,13 +49,20 @@ See: https://yq.aliyun.com/articles/86380
 * `getconf LONG_BIT`
 * `lsb_release -a`
 
-### 升级
+### 升级系统
 
 * `sudo apt-get update && sudo apt-get install linux-image-generic`
 * `sudo apt-get update && sudo apt-get install linux-generic` [askubuntu.com](https://askubuntu.com/questions/860695/how-to-upgrade-just-the-kernel)
 * [Update kernel](https://www.cyberciti.biz/faq/installing-latest-stable-mainline-linux-kernel-on-ubuntu-with-apt-get/)
 * `sudo apt-get update && sudo apt-get upgrade`
 * `sudo apt-get update && sudo apt-get dist-upgrade` [askubuntu.com](https://askubuntu.com/questions/222348/what-does-sudo-apt-get-update-do)
+
+### 升级软件
+* `sudo add-apt-repository ppa:jonathonf/aria2`
+* `sudo apt-get update`
+* `sudo apt-get install aria2`
+* `sudo add-apt-repository --remove -y ppa:ondrej/php`
+* `sudo apt update`
 
 ### 查看启动登录日志
 
