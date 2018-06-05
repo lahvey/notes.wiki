@@ -92,6 +92,8 @@ $ `cat /proc/uptime| awk -F. '{run_days=$1 / 86400;run_hour=($1 % 86400)/3600;ru
 * `ps auxf | grep nginx`
 * `lsof -p <pid>` # list open files
 * `rsync -a src/ dst/` & `rm -rf src/`
+* `for i in {1..100}; do echo "Hello Linux Terminal"; done`
+* [wget](https://gist.github.com/lahvey/2a905183c117e67555bed55758339493)
 
 命令行快捷键
 * `Ctrl+A` - `😄cmd opts`
