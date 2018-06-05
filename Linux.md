@@ -38,8 +38,7 @@ ServerAliveInterval 60
 ```
 See: https://yq.aliyun.com/articles/86380
 
-### 查看系统版本
-
+### Show System Version
 * `cat /etc/redhat-release` #CentOS
 * `cat /etc/issue`
 * **`cat /proc/version`**
@@ -49,32 +48,30 @@ See: https://yq.aliyun.com/articles/86380
 * `getconf LONG_BIT`
 * `lsb_release -a`
 
-### 升级系统
-
+### System Upgrade
 * `sudo apt-get update && sudo apt-get install linux-image-generic`
 * `sudo apt-get update && sudo apt-get install linux-generic` [askubuntu.com](https://askubuntu.com/questions/860695/how-to-upgrade-just-the-kernel)
 * [Update kernel](https://www.cyberciti.biz/faq/installing-latest-stable-mainline-linux-kernel-on-ubuntu-with-apt-get/)
 * `sudo apt-get update && sudo apt-get upgrade`
 * `sudo apt-get update && sudo apt-get dist-upgrade` [askubuntu.com](https://askubuntu.com/questions/222348/what-does-sudo-apt-get-update-do)
 
-### 升级软件
+### Software Upgrade
 * `sudo add-apt-repository ppa:jonathonf/aria2`
 * `sudo apt-get update`
 * `sudo apt-get install aria2`
 * `sudo add-apt-repository --remove -y ppa:ondrej/php`
 * `sudo apt update`
 
-### 查看启动登录日志
-
+### Boot log
 * `uptime`
 * `cat /proc/uptime`
 $ `date -d "$(awk -F. '{print $1}' /proc/uptime) second ago" +"%Y-%m-%d %H:%M:%S"`
 $ `cat /proc/uptime| awk -F. '{run_days=$1 / 86400;run_hour=($1 % 86400)/3600;run_minute=($1 % 3600)/60;run_second=$1 % 60;printf("系统已运行：%d天%d时%d分%d秒",run_days,run_hour,run_minute,run_second)}'`
-* `last` //显示用户的登录记录
+* `last` // show login logs
 * `lastlog`
-* `tune2fs -l /dev/sb1*  | grep 'Filesystem created:'` // 文件系统创建时间
+* `tune2fs -l /dev/sb1*  | grep 'Filesystem created:'` // system files created time
 
-### linux日志文件说明
+### linux logs
 * `/var/log/message` 系统启动后的信息和错误日志，是Red Hat Linux中最常用的日志之一
 * `/var/log/secure` 与安全相关的日志信息
 * `/var/log/maillog` 与邮件相关的日志信息
@@ -83,28 +80,28 @@ $ `cat /proc/uptime| awk -F. '{run_days=$1 / 86400;run_hour=($1 % 86400)/3600;ru
 * `/var/log/boot.log` 守护进程启动和停止相关的日志消息
 * `/var/log/wtmp` 该日志文件永久记录每个用户登录、注销及系统的启动、停机的事件
 
-### [打包解压](http://www.haojifang.cn/linux-tar-gzip.html)
+### [zip/unzip](http://www.haojifang.cn/linux-tar-gzip.html)
 * zip - `tar -zcvf /tmp/etc.tar.gz /etc`
 * unzip - `tar -zxvf /tmp/etc.tar.gz`
 
-### Command
+### Commands
 * `pgrep -l node`
 * `ps auxf | grep nginx`
 * `lsof -p <pid>` # list open files
 * `rsync -a src/ dst/` & `rm -rf src/`
 * `for i in {1..100}; do echo "Hello Linux Terminal"; done`
-* [wget](https://gist.github.com/lahvey/2a905183c117e67555bed55758339493)
 
-命令行快捷键
+### Command Line Shortcuts
 * `Ctrl+A` - `😄cmd opts`
 * `Ctrl+E` - `cmd opts😄`
 * `Move+F` - `cmd ▶opts▶` (Terminal->Preferences->Profiles->Keyboard->Use Option as Meta Key)
 * `Move+B` - `cmd ◀opts◀` ([More](http://stackoverflow.com/questions/657130/fastest-ways-to-move-the-cursor-on-a-terminal-command-line))
 
-命令行提交
+### HTTP Request
+* [wget](https://gist.github.com/lahvey/2a905183c117e67555bed55758339493)
 * `curl -H "Content-Type: application/json" -X POST -d '{"username":"xyz"}' http://localhost:3000/api/login`
 
-远程端口是否开启
+### Test Remote Port
 * `nc -w 10 <host> <port> && echo ok || echo no`
 * `telnet <host> <port>`
 
