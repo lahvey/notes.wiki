@@ -38,6 +38,11 @@ ServerAliveInterval 60
 ```
 See: https://yq.aliyun.com/articles/86380
 
+### [SSL](https://certbot.eff.org/#ubuntutrusty-nginx)
+* `sudo certbot --nginx`
+* `sudo certbot renew --dry-run`
+* `sudo certbot --authenticator webroot --installer nginx` # Only for manually change webroot
+
 ### Show System Version
 * `cat /etc/redhat-release` #CentOS
 * `cat /etc/issue`
