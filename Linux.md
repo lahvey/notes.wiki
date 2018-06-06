@@ -46,8 +46,8 @@ See: https://yq.aliyun.com/articles/86380
 * `openssl s_client -connect <HOST>:443` - show SSL handshake
 * Clear Chrome SSL Cache is not supported.
 * Remove Nginx SSL Certs & Stop Nginx & Start Nginx Should Clear The Cache.
-* [Server Name Indication(SNI)](http://nginx.org/en/docs/http/configuring_https_servers.html) is used for server name resolve with SSL.
-* [ssl_session_cache](http://nginx.org/en/docs/http/configuring_https_servers.html)
+* [Server Name Indication(SNI)](http://nginx.org/en/docs/http/configuring_https_servers.html#sni) is used for server name resolve with SSL.
+* [ssl_session_cache](http://nginx.org/en/docs/http/configuring_https_servers.html#optimization)
 
 ### Show System Version
 * `cat /etc/redhat-release` #CentOS
