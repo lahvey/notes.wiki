@@ -43,6 +43,12 @@ See: https://yq.aliyun.com/articles/86380
 * `sudo certbot renew --dry-run`
 * `sudo certbot --authenticator webroot --installer nginx` # Only for manually change webroot
 
+* `openssl s_client -connect <HOST>:443` - show SSL handshake
+* Clear Chrome SSL Cache is not supported.
+* Remove Nginx SSL Certs & Stop Nginx & Start Nginx Should Clear The Cache.
+* [Server Name Indication(SNI)](http://nginx.org/en/docs/http/configuring_https_servers.html) is used for server name resolve with SSL.
+* [ssl_session_cache](http://nginx.org/en/docs/http/configuring_https_servers.html)
+
 ### Show System Version
 * `cat /etc/redhat-release` #CentOS
 * `cat /etc/issue`
