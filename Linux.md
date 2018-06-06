@@ -42,7 +42,7 @@ See: https://yq.aliyun.com/articles/86380
 * `sudo certbot --nginx`
 * `sudo certbot renew --dry-run`
 * `sudo certbot --authenticator webroot --installer nginx` # Only for manually change webroot
-
+* [Multiple SSL domains on the same IP](https://serverfault.com/questions/109800/multiple-ssl-domains-on-the-same-ip-address-and-same-port)
 * `openssl s_client -connect <HOST>:443` - show SSL handshake
 * Clear Chrome SSL Cache is not supported.
 * Remove Nginx SSL Certs & Stop Nginx & Start Nginx Should Clear The Cache.
