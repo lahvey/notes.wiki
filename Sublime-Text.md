@@ -68,13 +68,23 @@
 ```
 ```javascript
 // SublimeLinter.sublime-settings
-"paths": {
-    "linux": [],
-    "osx": [
-        "/Users/lahvey/.nvm/versions/node/v6.2.0/bin"
-    ],
-    "windows": []
-},
+{
+    // "debug": true,
+    "paths": {
+        "linux": [],
+        "osx": [
+          "~/.nvm/versions/node/v8.9.0/bin"
+        ],
+        "windows": []
+    },
+    "linters": {
+        "eslint": {
+            "env": {
+                "PATH": "/Users/lahvey/.nvm/versions/node/v8.9.0/bin"
+            }
+        }
+    }
+}
 ```
 ```javascript
 // .jscsrc options
