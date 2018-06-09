@@ -40,6 +40,7 @@
 * [SublimeLinter](http://sublimelinter.readthedocs.org/en/latest/index.html) / [eslint](https://github.com/roadhump/SublimeLinter-eslint) [eslint-config-airbnb](https://www.npmjs.com/package/eslint-config-airbnb-base) / [jshint](https://github.com/SublimeLinter/SublimeLinter-jshint) / [jscs](http://jscs.info/) / [jsxhint](https://github.com/SublimeLinter/SublimeLinter-jsxhint) / [html-tidy](https://github.com/SublimeLinter/SublimeLinter-html-tidy)
 * [babel](https://github.com/babel/babel-sublime) `Preferences -> Color Scheme -> Babel`
 * [BracketHighlighter](https://github.com/facelessuser/BracketHighlighter)
+* [ESLint-Formatter](https://github.com/TheSavior/ESLint-Formatter)
 * [TerminalView](https://github.com/Wramberg/TerminalView)
 * [JavaScript Enhancements](https://github.com/pichillilorenzo/JavaScriptEnhancements)
 
