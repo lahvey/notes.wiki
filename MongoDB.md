@@ -1,3 +1,16 @@
+### [Install](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/)
+install from aliyun source:
+
+Ubuntu 14.04
+```bash
+echo "deb [ arch=amd64 ] http://mirrors.aliyun.com/mongodb/apt/ubuntu trusty/mongodb-org/3.6 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.6.list 
+```
+
+Ubuntu 16.04
+```bash
+echo "deb [ arch=amd64,arm64 ] http://mirrors.aliyun.com/mongodb/apt/ubuntu xenial/mongodb-org/3.6 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.6.list 
+```
+### Command
 From http://thejackalofjavascript.com/nodejs-restify-mongolab-build-rest-api/
 
 [Command](http://docs.mongodb.org/manual/reference/program/mongo/)	| Result
