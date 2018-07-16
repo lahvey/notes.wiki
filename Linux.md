@@ -57,7 +57,7 @@ See: https://yq.aliyun.com/articles/86380
 * `file /sbin/init` #32bit/64bit
 * **`uname -a`** or **`uname -sr`**
 * `getconf LONG_BIT`
-* `lsb_release -a`
+* **`lsb_release -a`**
 
 ### System Upgrade
 * `sudo apt-get update && sudo apt-get install linux-image-generic`
