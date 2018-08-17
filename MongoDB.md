@@ -36,6 +36,7 @@ db.createUser(userObj) | `db.createUser({user:'admin',pwd:'123456',roles:['root'
 * `mongo -u username -p password database`
 
 ### Security
+* [Enable Authentication](https://docs.mongodb.com/manual/tutorial/enable-authentication/)
 * [Create User](https://docs.mongodb.com/manual/tutorial/enable-authentication/)
 * [User Roles](https://docs.mongodb.com/manual/reference/built-in-roles/)
 * `bindIp: 127.0.0.1,10.x.x.x` **(Only for local ip)**
