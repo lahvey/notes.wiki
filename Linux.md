@@ -96,6 +96,7 @@ $ `cat /proc/uptime| awk -F. '{run_days=$1 / 86400;run_hour=($1 % 86400)/3600;ru
 * unzip - `tar -zxvf /tmp/etc.tar.gz`
 
 ### Commands
+* `openssl rand -hex 32` # random hex string
 * `pgrep -l node`
 * `ps auxf | grep nginx`
 * `lsof -p <pid>` # list open files
