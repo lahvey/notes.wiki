@@ -3,6 +3,11 @@
 * `HTTP_PROXY=http://server:port <command>`
 * `export http_proxy=http://your.proxy.server:port && <command>`
 
+### Ubuntu
+*[Initial Server Setup with Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-16-04)
+* [How To Install Nginx on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-16-04)
+* [How To Install Linux, Apache, MySQL, PHP (LAMP) stack on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-16-04)
+
 ### SSH
 [Best Practice](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04)
 ```
