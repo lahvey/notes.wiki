@@ -42,6 +42,7 @@ $ forever columns add dir
 $ npm install pm2 -g --unsafe-perm
 $ pm2 start app.js -x -- --prod
 $ pm2 logs 0 --err
+$ pm2 start app.js --cron "* 8 * * *" // restart at 8:00 every day
 ```
 ### Issues
 * When using jshint & bluebird, it throws `Redefinition of 'Promise'`
