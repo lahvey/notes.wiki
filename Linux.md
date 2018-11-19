@@ -96,6 +96,15 @@ $ `cat /proc/uptime| awk -F. '{run_days=$1 / 86400;run_hour=($1 % 86400)/3600;ru
 * `/var/log/boot.log` 守护进程启动和停止相关的日志消息
 * `/var/log/wtmp` 该日志文件永久记录每个用户登录、注销及系统的启动、停机的事件
 
+### Cron
+# `grep CRON /var/log/syslog`
+# `crontab -e`
+```
+# set path for command used in script
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+*/5 * * * * /home/lahvey/script.sh >> /home/lahvey/cron.log 2>&1
+```
+
 ### [zip/unzip](http://www.haojifang.cn/linux-tar-gzip.html)
 * zip - `tar -zcvf /tmp/etc.tar.gz /etc`
 * unzip - `tar -zxvf /tmp/etc.tar.gz`
