@@ -97,8 +97,8 @@ $ `cat /proc/uptime| awk -F. '{run_days=$1 / 86400;run_hour=($1 % 86400)/3600;ru
 * `/var/log/wtmp` 该日志文件永久记录每个用户登录、注销及系统的启动、停机的事件
 
 ### Cron
-# `grep CRON /var/log/syslog`
-# `crontab -e`
+* `grep CRON /var/log/syslog`
+* `crontab -e`
 ```
 # set path for command used in script
 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
