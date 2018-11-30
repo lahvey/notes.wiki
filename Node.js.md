@@ -50,6 +50,7 @@ $ pm2 start app.js --cron "* 8 * * *" // restart at 8:00 every day
 "predef": [ "-Promise" ]
 ```
 * [wechat shakearound](http://mp.weixin.qq.com/wiki/3/9fe34e4bfdc162ff173d85d98dc06db3.html) js file must be included in body but not head, because it uses document.body which is not set in head.
+* Run `npm cache clean --force` for error `Unexpected end of JSON input while parsing near '...z"},"engines":["node`
 
 ### Tips
 * get request url
