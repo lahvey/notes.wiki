@@ -144,3 +144,4 @@ PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 ### CentOS
 * Java upgrade - [Java7](http://tecadmin.net/steps-to-install-java-on-centos-5-6-or-rhel-5-6/)
 * Python Install - [Python 2.7](https://www.digitalocean.com/community/tutorials/how-to-set-up-python-2-7-6-and-3-3-3-on-centos-6-4)/[setuptools](https://pypi.python.org/pypi/setuptools)
+* [How To Create a Sudo User on CentOS ](https://www.digitalocean.com/community/tutorials/how-to-create-a-sudo-user-on-centos-quickstart)
