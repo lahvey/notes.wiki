@@ -24,9 +24,10 @@ db.collectionName.find() |	will show all the documents in that collection
 db.collectionName.findOne() |	will show the first document
 db.collectionName.find().pretty() |	will pretty print the JSON data in console
 db.collectionName.insert({key : value}) |	will insert a new record
-db.collectionName.update({condition : value}, {$set : {key:value}}, {upsert : true}) |	will update a record with the given condition &amp; sets the required value. If upsert is true a new document will be created if no documents with matching condition are found
+db.collectionName.update({condition : value}, {$set : {key: value}}, {upsert : true}) |	will update a record with the given condition &amp; sets the required value. If upsert is true a new document will be created if no documents with matching condition are found
+db.collectionName.updateMany({condition : value}, {$set : {key: value}}) | [Updates multiple documents within the collection based on the filter.](https://docs.mongodb.com/manual/reference/method/db.collection.updateMany/)
 db.collectionName.remove({}) |	will remove all the documents in that collection
-db.collectionName.remove({key : value}) |	will remove the documents matching the condition
+db.collectionName.remove({key: value}) |	will remove the documents matching the condition
 db.dropDatabase() | drop database, should `use dbName` first; command: `mongo dbName --eval "db.dropDatabase()"`
 db.dropUser('user') | remove database user after `use db`
 db.createUser(userObj) | `db.createUser({user:'admin',pwd:'123456',roles:['root']})`, `dbOwner` for database user
