@@ -18,3 +18,19 @@
 
 ### Reference
 * [charlesproxy](https://www.charlesproxy.com/documentation/proxying/ssl-proxying/)
+
+## Wechat
+
+### TBS Debug
+Send to Wechat:
+* http://debugx5.qq.com
+* 信息 => 打开TBS内核Inspector调试功能
+* http://debugtbs.qq.com
+
+Connect with USB & Enable `Transfer files`
+* Chorme open `chrome://inspect/#devices`
+
+vConsole
+* https://github.com/Tencent/vConsole
+* https://github.com/liriliri/eruda
+* https://github.com/wuchangming/spy-debugger
