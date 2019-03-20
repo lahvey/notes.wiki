@@ -43,7 +43,9 @@ $ npm install pm2 -g --unsafe-perm
 $ pm2 start app.js -x -- --prod
 $ pm2 logs 0 --err
 $ pm2 start app.js --cron "* 8 * * *" // restart at 8:00 every day
+$ Mac: `sudo env PATH=$PATH:/Users/lahvey/.nvm/versions/node/v8.9.0/bin /Users/lahvey/.nvm/versions/node/v8.9.0/lib/node_modules/pm2/bin/pm2 startup launchd -u loulin --hp /Users/lahvey` => `launchctl load -w /Users/lahvey/Library/LaunchAgents/pm2.lahvey.plist`
 ```
+
 ### Issues
 * When using jshint & bluebird, it throws `Redefinition of 'Promise'`
 ```js
