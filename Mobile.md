@@ -5,6 +5,7 @@
 * Help → SSL Proxying → Install Charles Root Certificate → Search "Charles" in Keychain → Get Info → Trust → Always Trust
 
 ### On Android
+0. **Set Lock screen & password**
 1. Connect to Charles via http proxy
 2. Visit http://ssl.charles/
 3. Download `downloadfile.crt`
