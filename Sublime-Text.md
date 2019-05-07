@@ -34,7 +34,7 @@
 	"draw_white_space": "all"
 }
 ```
-* [Use FiraCode Font](https://github.com/tonsky/FiraCode)
+* Suggested Fonts: `Operator Mono`, [Use FiraCode Font](https://github.com/tonsky/FiraCode)
 
 ### Plugins
 * [AutoFileName](https://github.com/BoundInCode/AutoFileName)
