@@ -34,6 +34,8 @@
 	"draw_white_space": "all"
 }
 ```
+* [Use FiraCode Font](https://github.com/tonsky/FiraCode)
+
 ### Plugins
 * [AutoFileName](https://github.com/BoundInCode/AutoFileName)
 * [Git Gutter](http://www.jisaacks.com/gitgutter)
