@@ -79,6 +79,7 @@ Mac DB Dump & Restore: `xzcat data.xz | /Library/PostgreSQL/9.4/bin/psql -U USER
 ```bash
 $ pg_restore -Fc -d DB_NAME -h 127.0.0.1 -U USER -O /tmp/db.backup # use -O to ignore role mismatch
 ```
+Recommend `pg_dumpall`
 
 See: http://postgresguide.com/utilities/backup-restore.html
 
