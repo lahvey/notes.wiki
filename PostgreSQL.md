@@ -81,7 +81,9 @@ $ pg_restore -Fc -d DB_NAME -h 127.0.0.1 -U USER -O /tmp/db.backup # use -O to i
 ```
 Recommend `pg_dumpall`
 
-See: http://postgresguide.com/utilities/backup-restore.html
+See: 
+* http://postgresguide.com/utilities/backup-restore.html
+* https://www.opsdash.com/blog/postgresql-backup-restore.html
 
 ## Issue
 * `psql: FATAL:  no pg_hba.conf entry for host "[local]", user "root", database "DB_NAME", SSL off`, Most of the time the db user should be specified, such as `psql -U postgres`, otherwise add `local all all trust` to pg_hba.conf and restart.
