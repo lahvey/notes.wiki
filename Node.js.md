@@ -19,6 +19,7 @@
 * npm config set registry https://registry.npm.taobao.org
 * npm config set disturl https://npm.taobao.org/dist
 * npm config set puppeteer_download_host https://npm.taobao.org/mirrors
+* npm config set ELECTRON_MIRROR https://npm.taobao.org/mirrors/electron/
 
 ### Bower
 * Proxy
