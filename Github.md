@@ -47,9 +47,10 @@ $ git push origin master
 - [x] Done
 - [ ] To Be Done
 * Git Ignore - "/<file name>" only excludes file from root folder, otherwise it will exclude files with the name under all sub folders.
- 1. .gitignore
- 2. $GIT_DIR/info/exclude
- 3. $HOME/.config/git/ignore (core.excludesFile in ~/.gitconfig as default)
+ 1. `.gitignore`
+ 2. `$GIT_DIR/info/exclude`
+ 3. `$HOME/.config/git/ignore` (`core.excludesFile` in `~/.gitconfig` as default)
+ 4. `.gitignore` only ignore untracked files, use `git rm --cached file` to remove tracked files from `.gitignore`
 * [Tags](http://stackoverflow.com/questions/5195859/push-a-tag-to-a-remote-repository-using-git)
 ```bash
 $ git tag -a v1.0 [branch_name|sha1] -m "Version 1.0 Stable"
