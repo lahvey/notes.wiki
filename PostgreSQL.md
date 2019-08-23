@@ -1,12 +1,33 @@
 # PostgreSQL
-## Install
-* CentOS 6/PostgreSQL 9.4
+
+## CentOS 6/PostgreSQL 9.4
 * http://www.postgresql.org/download/
 ```shell
 $ yum install postgresql94-server postgresql94-contrib
 $ service postgresql-9.4 initdb
 $ chkconfig postgresql-9.4 on
 ```
+
+- `/var/lib/pgsql/9.4/data/postgresql.conf`
+```ini
+listen_addresses = '*'
+log_directory = 'pg_log'
+log_filename = 'postgresql-%a.log'
+```
+
+## CentOS 7/PostgreSQL 9.6
+- [Install](https://www.linode.com/docs/databases/postgresql/how-to-install-postgresql-relational-databases-on-centos-7/)
+- Secure Local Access: `sudo vim /var/lib/pgsql/9.6/data/pg_hba.conf`
+```
+host    all             all             127.0.0.1/32            md5
+host    all             all             all                     md5
+```
+- `sudo systemctl restart postgresql-9.6`
+- `sudo su - postgres`
+- `psql -U postgres`
+- postgres=# `CREATE ROLE <user> WITH SUPERUSER CREATEDB CREATEROLE LOGIN ENCRYPTED PASSWORD 'pass';`
+- postgres=# `CREATE ROLE <user> WITH CREATEDB LOGIN ENCRYPTED PASSWORD 'pass';`
+
 ## Configuration
 - [How To Use Roles and Manage Grant Permissions in PostgreSQL on a VPS](https://www.digitalocean.com/community/tutorials/how-to-use-roles-and-manage-grant-permissions-in-postgresql-on-a-vps--2)
 
@@ -26,14 +47,7 @@ $ su - postgres
 ```
 * http://suite.opengeo.org/docs/latest/dataadmin/pgGettingStarted/firstconnect.html
 
-### CentOS
-```
-# /var/lib/pgsql/9.4/data/postgresql.conf
-listen_addresses = '*'
-log_directory = 'pg_log'
-log_filename = 'postgresql-%a.log'
-```
-### Ubuntu
+## Ubuntu
 * config - `/etc/postgresql/9.4/main/postgresql.conf`
 * data - `/var/lib/postgresql/9.4/main`
 * locale - `en_US.UTF-8`
