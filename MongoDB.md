@@ -1,16 +1,31 @@
-### [Install](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/)
-install from aliyun source:
+## [Install](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/)
+Install from aliyun source:
 
-Ubuntu 14.04
+### Ubuntu 14.04
 ```bash
 echo "deb [ arch=amd64 ] http://mirrors.aliyun.com/mongodb/apt/ubuntu trusty/mongodb-org/4.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.0.list 
 ```
 
-Ubuntu 16.04
+### Ubuntu 16.04
 ```bash
 echo "deb [ arch=amd64,arm64 ] http://mirrors.aliyun.com/mongodb/apt/ubuntu xenial/mongodb-org/4.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.0.list 
 ```
-### Command
+
+### [CentOS 7](https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-centos-7)
+- Adding the MongoDB Repository
+```ini
+[mongodb-org-4.2]
+name=MongoDB Repository
+baseurl=https://mirrors.aliyun.com/mongodb/yum/redhat/7Server/mongodb-org/4.2/x86_64/
+gpgcheck=1
+enabled=1
+gpgkey=https://www.mongodb.org/static/pgp/server-4.2.asc
+```
+- `sudo yum install mongodb-org`
+- `sudo systemctl start/reload/stop/enable mongod`
+- `sudo tail /var/log/mongodb/mongod.log`
+
+## Command
 From http://thejackalofjavascript.com/nodejs-restify-mongolab-build-rest-api/
 
 [Command](http://docs.mongodb.org/manual/reference/program/mongo/)	| Result
@@ -32,24 +47,24 @@ db.dropDatabase() | drop database, should `use dbName` first; command: `mongo db
 db.dropUser('user') | remove database user after `use db`
 db.createUser(userObj) | `db.createUser({user:'admin',pwd:'123456',roles:['root']})`, `dbOwner` for database user
 
-### Shell
+## Shell
 * `mongo host:port/database -u username -p password`
 * `mongo -u username -p password database`
 
-### Security
+## Security
 * [Enable Authentication](https://docs.mongodb.com/manual/tutorial/enable-authentication/)
 * [Create User](https://docs.mongodb.com/manual/tutorial/enable-authentication/)
 * [User Roles](https://docs.mongodb.com/manual/reference/built-in-roles/)
 * `bindIp: 127.0.0.1,10.x.x.x` **(Only for local ip)**
 * security:\n  `authorization: enabled`
 
-### [Config](http://docs.mongodb.org/manual/reference/configuration-options/) / [Options](http://docs.mongodb.org/manual/reference/program/mongod/)
+## [Config](http://docs.mongodb.org/manual/reference/configuration-options/) / [Options](http://docs.mongodb.org/manual/reference/program/mongod/)
 * /etc/mongod.conf
 * /etc/init/mongod.conf
 * mongod --config /etc/mongodb.conf
 * sudo chown -R mongodb:mongodb /data/db (For: Unable to create/open lock file: /data/mongod.lock errno:13 Permission denied)
 
-### Backup & Restore
+## Backup & Restore
 * `mongodump -d dbName -o dir`
 * `mongodump --host 127.0.0.1 --db dbName -username userName --password userPass --out ./mongodump/dumpdb`
 * `mongorestore -d dbName dir/dbName`
