@@ -8,7 +8,7 @@
 
 ### [NVM](https://github.com/creationix/nvm#listing-versions)
 * https://github.com/creationix/nvm
-* export NODEJS_ORG_MIRROR=https://npm.taobao.org/mirrors/node 
+* export NVM_NODEJS_ORG_MIRROR=https://npm.taobao.org/mirrors/node 
 
 ### NPM
 * [publish modules](https://gist.github.com/coolaj86/1318304)
