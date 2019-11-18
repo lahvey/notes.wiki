@@ -14,7 +14,7 @@
 
 ### On iOS
 1. Connect to Charles via http proxy
-2. Open Safari, go to `http://ssl.charles/`
+2. Open Safari, go to http://chls.pro/ssl
 3. Go to Settings -> Profile Downloaded, Install
 4. Go to Settings -> General -> About -> Certificate Trust Settings -> Enable Full Trust
 
