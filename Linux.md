@@ -78,6 +78,10 @@ See: https://yq.aliyun.com/articles/86380
 * `sudo add-apt-repository --remove -y ppa:ondrej/php`
 * `sudo apt update`
 
+Fix security issues:
+* `sudo apt-cache search ntp`
+* `sudo apt-get install --reinstall ntp`
+
 ### Boot log
 * `uptime`
 * `cat /proc/uptime`
