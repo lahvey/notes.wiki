@@ -66,10 +66,10 @@ See: https://yq.aliyun.com/articles/86380
 
 ### System Upgrade
 * `sudo apt-get update && sudo apt-get install linux-image-generic`
-* `sudo apt-get update && sudo apt-get install linux-generic` [askubuntu.com](https://askubuntu.com/questions/860695/how-to-upgrade-just-the-kernel)
+* ✔ `sudo apt-get update && sudo apt-get install linux-generic` [askubuntu.com](https://askubuntu.com/questions/860695/how-to-upgrade-just-the-kernel)
 * [Update kernel](https://www.cyberciti.biz/faq/installing-latest-stable-mainline-linux-kernel-on-ubuntu-with-apt-get/)
 * `sudo apt-get update && sudo apt-get upgrade`
-* `sudo apt-get update && sudo apt-get dist-upgrade` [askubuntu.com](https://askubuntu.com/questions/222348/what-does-sudo-apt-get-update-do)
+* ✔ `sudo apt-get update && sudo apt-get dist-upgrade` [askubuntu.com](https://askubuntu.com/questions/222348/what-does-sudo-apt-get-update-do)
 
 ### Software Upgrade
 * `sudo add-apt-repository ppa:jonathonf/aria2`
