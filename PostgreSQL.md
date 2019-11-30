@@ -25,6 +25,7 @@ host    all             all             all                     md5
 - `sudo systemctl restart postgresql-9.6`
 - `sudo su - postgres`
 - `psql -U postgres`
+- postgres=# `\conninfo`
 - postgres=# `CREATE ROLE <user> WITH SUPERUSER CREATEDB CREATEROLE LOGIN ENCRYPTED PASSWORD 'pass';`
 - postgres=# `CREATE ROLE <user> WITH CREATEDB LOGIN ENCRYPTED PASSWORD 'pass';`
 
