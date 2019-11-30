@@ -120,6 +120,7 @@ PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 * `lsof -p <pid>` # list open files
 * `rsync -a src/ dst/` & `rm -rf src/`
 * `for i in {1..100}; do echo "Hello Linux Terminal"; done`
+* `ss -nlt | grep 5432`
 
 ### Command Line Shortcuts
 * `Ctrl+A` - `😄cmd opts`
