@@ -26,6 +26,7 @@ host    all             all             all                     md5
 - `sudo su - postgres`
 - `psql -U postgres`
 - postgres=# `\conninfo`
+- postgres=# `\du` # List of roles
 - postgres=# `CREATE ROLE <user> WITH SUPERUSER CREATEDB CREATEROLE LOGIN ENCRYPTED PASSWORD 'pass';`
 - postgres=# `CREATE ROLE <user> WITH CREATEDB LOGIN ENCRYPTED PASSWORD 'pass';`
 
