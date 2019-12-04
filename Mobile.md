@@ -11,6 +11,7 @@
 3. Download `downloadfile.crt`
 4. WIFI Setting → Advanced settings → Install certificates -> Select `downloadfile.crt` to install
 5. `No certificate to install` - Use Chrome to download certificate and install
+6. `键入凭据存储的密码` - 设置锁屏密码后再试
 
 ### On iOS
 1. Connect to Charles via http proxy
