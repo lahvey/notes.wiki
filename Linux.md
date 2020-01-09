@@ -139,7 +139,9 @@ PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 ### Nginx
 * CentOS - yum install http://nginx.org/packages/mainline/centos/6/x86_64/RPMS/nginx-1.9.2-1.el6.ngx.x86_64.rpm
 * index.html not work - check error log `/var/log/nginx/error.log` if there are [permission errors](http://stackoverflow.com/questions/25774999/nginx-stat-failed-13-permission-denied): `*1 stat() "/root/public/" failed (13: Permission denied)`
-`chmod o+x /home && chmod o+x /home/user && chmod o+x /home/user/www/...`
+  * `chmod o+x /home`
+  * `chmod o+x /home/user`
+  * `chmod o+x /home/user/www/...`
 * directory index of "/home/public/" is forbidden - [try_files](https://gist.github.com/lahvey/ffe269d7192e7a0061c4) works differently with Ubuntu, it tries $uri/ as listing directory instead of tring index files if no index files found. So should remove $uri/ if not needed.
 * [Nginx WebSocket Proxy](https://github.com/nicokaiser/nginx-websocket-proxy)
 * [Nginx Install on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-14-04-lts)
