@@ -56,6 +56,11 @@ $ Mac: `sudo env PATH=$PATH:/Users/lahvey/.nvm/versions/node/v8.9.0/bin /Users/l
 ```
 * [wechat shakearound](http://mp.weixin.qq.com/wiki/3/9fe34e4bfdc162ff173d85d98dc06db3.html) js file must be included in body but not head, because it uses document.body which is not set in head.
 * Run `npm cache clean --force` for error `Unexpected end of JSON input while parsing near '...z"},"engines":["node`
+* CentOS install `canvas` fix:
+```shell
+> sudo yum install cairo cairo-devel cairomm-devel libjpeg-turbo-devel pango pango-devel pangomm pangomm-devel gcc-c++
+> npm i canvas --build-from-source
+```
 
 ### Tips
 * get request url
