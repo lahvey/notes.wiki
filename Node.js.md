@@ -47,6 +47,7 @@ $ pm2 start app.js -x -- --prod
 $ pm2 logs 0 --err
 $ pm2 start app.js --cron "* 8 * * *" // restart at 8:00 every day
 $ Mac: `sudo env PATH=$PATH:/Users/lahvey/.nvm/versions/node/v8.9.0/bin /Users/lahvey/.nvm/versions/node/v8.9.0/lib/node_modules/pm2/bin/pm2 startup launchd -u loulin --hp /Users/lahvey` => `launchctl load -w /Users/lahvey/Library/LaunchAgents/pm2.lahvey.plist`
+$ Mac: `Error: EPERM: operation not permitted, uv_cwd` => [Kill PM2 daemon (pm2 kill) and start pm2 daemon on another directory (e.g. cd ~ && pm2)](https://github.com/Unitech/pm2/issues/2057#issuecomment-204257301)
 ```
 
 ### Issues
