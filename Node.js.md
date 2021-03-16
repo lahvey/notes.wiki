@@ -63,6 +63,7 @@ $ pm2 start app.js --cron "* 8 * * *" // restart at 8:00 every day
 > sudo yum install cairo cairo-devel cairomm-devel libjpeg-turbo-devel pango pango-devel pangomm pangomm-devel gcc-c++
 > npm i canvas --build-from-source
 ```
+* React component UI is not the same as demo, **first check if the package is the latest version from npm**.
 
 ### Tips
 * get request url
