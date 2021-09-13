@@ -29,7 +29,7 @@ $ git clone git@b.github.com:lahvey/b.git
 
 ### Rebase
 * [Rebase](https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request)
-* `git reset --hard &lt;sha1-commit-id&gt;|HEAD|HEAD~1|HEAD~n` [Stack Overflow](http://stackoverflow.com/questions/1338728/delete-commits-from-a-branch-in-git) `git push --force`
+* `git reset --hard <sha1-commit-id>|HEAD|HEAD~1|HEAD~n` [Stack Overflow](http://stackoverflow.com/questions/1338728/delete-commits-from-a-branch-in-git) `git push --force`
 * git fork update
 ```
 $ git remote
@@ -77,3 +77,29 @@ $ git push origin <branch> --force
 
 ### Issues
 * If ssh is configured but still no permission, try `git remote set-url origin https://name:password@github.org/repo.git` or use git protocol: `git remote set-url origin git@github.com:user/repo.git`
+* `git add .` gives **warning: CRLF will be replaced by LF**. if `git config --global core.autocrlf false` not work, add config in `.gitattributes`:
+```config
+# (binary is a macro for -text -diff)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.mov binary
+*.mp4 binary
+*.mp3 binary
+*.flv binary
+*.fla binary
+*.swf binary
+*.gz binary
+*.zip binary
+*.7z binary
+*.ttf binary
+*.eot binary
+*.woff binary
+*.pyc binary
+*.pdf binary
+*.ez binary
+*.bz2 binary
+*.swp binary
+```
