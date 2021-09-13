@@ -29,7 +29,7 @@ $ git clone git@b.github.com:lahvey/b.git
 
 ### Rebase
 * [Rebase](https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request)
-* git reset --hard &lt;sha1-commit-id&gt;|HEAD|HEAD~1|HEAD~n [Stack Overflow](http://stackoverflow.com/questions/1338728/delete-commits-from-a-branch-in-git)
+* `git reset --hard &lt;sha1-commit-id&gt;|HEAD|HEAD~1|HEAD~n` [Stack Overflow](http://stackoverflow.com/questions/1338728/delete-commits-from-a-branch-in-git) `git push --force`
 * git fork update
 ```
 $ git remote
