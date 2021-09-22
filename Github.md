@@ -26,6 +26,7 @@ $ git clone git@b.github.com:lahvey/b.git
 
 ### Revert & Reset
 * [Reverting The Working Copy to an Older Commit](http://stackoverflow.com/questions/4114095/how-to-revert-git-repository-to-a-previous-commit#answer-12049323)
+* Reset to remote: git reset FETCH_HEAD --hard
 
 ### Rebase
 * [Rebase](https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request)
