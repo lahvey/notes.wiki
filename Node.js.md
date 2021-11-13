@@ -75,15 +75,8 @@ var fullUrl = req.protocol + '://' + req.get('Host') + req.originalUrl;
 * `node --prof` [visualization tool](https://v8.googlecode.com/svn/branches/bleeding_edge/tools/profviz/profviz.html)
 * chrome://tracing/
 
-### SailsJS
-```js
-sails.config.views.locals = {
-  title: 'site title',
-  keywords: 'site keywords',
-  description: 'site description'
-}
-```
-* Waterline model promise method like save() must be followed with then(), otherwise it will not be executed.
+### Nest.js
+* `@Query() query: QueryDto` - QueryDto should not be imported as type, otherwise Swagger will not generate type information.
 
 ### [Sequelize](https://gist.github.com/lahvey/5134ebe39c6e0ddf2d5db4c505842f6c)
 * If model definition uses another Sequelize module(required from another space), the type system will corrupt, such as losing jsonb constructor.
