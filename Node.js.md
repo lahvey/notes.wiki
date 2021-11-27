@@ -80,3 +80,6 @@ var fullUrl = req.protocol + '://' + req.get('Host') + req.originalUrl;
 
 ### [Sequelize](https://gist.github.com/lahvey/5134ebe39c6e0ddf2d5db4c505842f6c)
 * If model definition uses another Sequelize module(required from another space), the type system will corrupt, such as losing jsonb constructor.
+
+### ECharts
+* `series.line.label.opacity` does not work when doing backend render, due to animation is set by default and [opacity is set to 0](https://github.com/apache/echarts/blob/790687df55a5dbe286e52cf182c0983938efd367/src/chart/line/LineView.ts#L1133) when animation starts.
