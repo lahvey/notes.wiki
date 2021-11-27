@@ -15,4 +15,4 @@
 * 网络间歇性中断的首要原因：**IP地址冲突**
 
 ### 端口
-* 端口范围被Hyper-V等预定会导致一定范围的端口都不能使用，查看：`netsh int ipv4 show excludedportrange protocol=tcp`，参考：https://hungyi.net/posts/wsl2-reserved-ports/，使用管理员执行`net stop winnat`释放 
+* 端口范围被Hyper-V等预定会导致一定范围的端口都不能使用，查看：`netsh int ipv4 show excludedportrange protocol=tcp`，参考：https://hungyi.net/posts/wsl2-reserved-ports/ ，使用管理员执行`net stop winnat`释放 
