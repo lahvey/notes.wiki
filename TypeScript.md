@@ -15,3 +15,6 @@ explains why:
 ```ts
 type Exclude<T, U> = T extends U ? never : T;
 ```
+
+### Global definition
+- for ts-node: https://stackoverflow.com/questions/51610583/ts-node-ignores-d-ts-files-while-tsc-successfully-compiles-the-project
