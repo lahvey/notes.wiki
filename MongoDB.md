@@ -1,14 +1,14 @@
 ## [Install](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/)
 Install from aliyun source:
 
-### Ubuntu 14.04
-```bash
-echo "deb [ arch=amd64 ] http://mirrors.aliyun.com/mongodb/apt/ubuntu trusty/mongodb-org/4.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.0.list 
-```
-
 ### Ubuntu 16.04
 ```bash
 echo "deb [ arch=amd64,arm64 ] http://mirrors.aliyun.com/mongodb/apt/ubuntu xenial/mongodb-org/4.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.0.list 
+```
+
+### Ubuntu 20.04
+```bash
+echo "deb [ arch=amd64,arm64 ] https://mirrors.aliyun.com/mongodb/apt/ubuntu focal/mongodb-org/5.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-5.0.list
 ```
 
 ### [CentOS 7](https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-centos-7)
@@ -44,19 +44,19 @@ db.collectionName.updateMany({condition : value}, {$set : {key: value}}) | [Upda
 db.collectionName.remove({}) |	will remove all the documents in that collection
 db.collectionName.remove({key: value}) |	will remove the documents matching the condition
 db.dropDatabase() | drop database, should `use dbName` first; command: `mongo dbName --eval "db.dropDatabase()"`
+db.getUsers(); | list all users, or `show users;`
 db.dropUser('user') | remove database user after `use db`
 db.createUser(userObj) | `db.createUser({user:'admin',pwd:'123456',roles:['root']})`, `dbOwner` for database user
 
 ## Shell
+* `mongosh --port 27017 --authenticationDatabase "admin" -u "username" -p`
 * `mongo host:port/database -u username -p password`
 * `mongo -u username -p password database`
 
 ## Security
-* [Enable Authentication](https://docs.mongodb.com/manual/tutorial/enable-authentication/)
-* [Create User](https://docs.mongodb.com/manual/tutorial/enable-authentication/)
-* [User Roles](https://docs.mongodb.com/manual/reference/built-in-roles/)
+* [Enable Authentication](https://docs.mongodb.com/manual/tutorial/enable-authentication/): in `/etc/mongod.conf`, add `security:\n  authorization: enabled`
+* [User Roles](https://www.mongodb.com/docs/manual/reference/built-in-roles/)
 * `bindIp: 127.0.0.1,10.x.x.x` **(Only for local ip)**
-* security:\n  `authorization: enabled`
 
 ## [Config](http://docs.mongodb.org/manual/reference/configuration-options/) / [Options](http://docs.mongodb.org/manual/reference/program/mongod/)
 * /etc/mongod.conf
