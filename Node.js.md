@@ -77,6 +77,7 @@ var fullUrl = req.protocol + '://' + req.get('Host') + req.originalUrl;
 
 ### Nest.js
 * `@Query() query: QueryDto` - QueryDto should not be imported as type, otherwise Swagger will not generate type information.
+* App can't start and exits without exception, mostly because the redis config is wrong. Check all the parameters where redis is used.
 
 ### [Sequelize](https://gist.github.com/lahvey/5134ebe39c6e0ddf2d5db4c505842f6c)
 * If model definition uses another Sequelize module(required from another space), the type system will corrupt, such as losing jsonb constructor.
