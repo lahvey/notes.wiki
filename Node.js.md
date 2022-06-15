@@ -15,11 +15,25 @@
 * `--` lets you pass arguments through to package scripts, such as `npm run grunt -- --version`
 * [Shorthands](https://docs.npmjs.com/misc/config#shorthands-and-other-cli-niceties): `-S: --save`, `-D: --save-dev`
 * npm --proxy http://username:password@proxy-server install
-* npm config set registry https://registry.npmjs.org/
-* npm config set registry https://registry.npm.taobao.org
-* npm config set disturl https://npm.taobao.org/dist
-* npm config set puppeteer_download_host https://npm.taobao.org/mirrors
-* npm config set ELECTRON_MIRROR https://npm.taobao.org/mirrors/electron/
+
+`.npmrc`
+```ini
+# registry=https://registry.npmjs.org/
+registry=https://registry.npmmirror.com
+disturl=https://registry.npmmirror.com/dist
+
+canvas_binary_host_mirror=https://registry.npmmirror.com/-/binary/canvas/
+sass_binary_site=https://registry.npmmirror.com/-/binary/node-sass
+nodejs_org_mirror=https://registry.npmmirror.com/-/binary/node/
+electron_mirror=https://registry.npmmirror.com/-/binary/electron/
+electron_builder_binaries_mirror=https://registry.npmmirror.com/-/binary/electron-builder-binaries/
+chromedriver_cdnurl=https://registry.npmmirror.com/-/binary/chromedriver/
+operadriver_cdnurl=https://registry.npmmirror.com/-/binary/operadriver/
+selenium_cdnurl=https://registry.npmmirror.com/-/binary/selenium/
+node_inspector_cdnurl=https://registry.npmmirror.com/-/binary/node-inspector/
+fsevents_binary_host_mirror=https://registry.npmmirror.com/-/binary/fsevents/
+```
+other binary see: https://registry.npmmirror.com/binary.html
 
 ### Bower
 * Proxy
