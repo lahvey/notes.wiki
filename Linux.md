@@ -150,6 +150,20 @@ PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 * [Nginx configuration for Mac OS X with Homebrew, using sites-enabled directory.](https://gist.github.com/jimothyGator/5436538)
 * If browser forces subdomain to use https, add `add_header Strict-Transport-Security: max-age=31536000` or remove `includeSubdomains` in the top level ssl config, see [HTTP Strict Transport Security Cheat Sheet](https://www.owasp.org/index.php/HTTP_Strict_Transport_Security_Cheat_Sheet), [Server side solution to stop redirect from http to https in Chrome](https://www.erol.name/server-side-solution-stop-redirect-http-https-chrome/). Go to `chrome://net-internals/#hsts` to remove HSTS cache
 
+### VMware
+- Expand Logical Volume disk storage: https://packetpushers.net/ubuntu-extend-your-default-lvm-space/
+```sh
+cfdisk -> Free space -> Resize -> Write
+pvresize /dev/sda3
+pvdisplay
+vgdisplay
+lvdisplay
+lvextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv
+lvdisplay 
+df -h
+resize2fs /dev/mapper/ubuntu--vg-ubuntu--lv
+```
+
 ### CentOS
 * Java upgrade - [Java7](http://tecadmin.net/steps-to-install-java-on-centos-5-6-or-rhel-5-6/)
 * Python Install - [Python 2.7](https://www.digitalocean.com/community/tutorials/how-to-set-up-python-2-7-6-and-3-3-3-on-centos-6-4)/[setuptools](https://pypi.python.org/pypi/setuptools)
