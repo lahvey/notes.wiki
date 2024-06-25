@@ -3,6 +3,12 @@
 * `HTTP_PROXY=http://server:port <command>`
 * `export http_proxy=http://your.proxy.server:port && <command>`
 
+Forward local proxy to server:
+- `ssh -R 7890:localhost:7890 user@server`
+
+On server:
+- `curl --socks5 127.0.0.1:7890 https://abc.com`
+
 ### Ubuntu
 * [Initial Server Setup with Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-16-04)
 * [How To Install Nginx on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-16-04)
