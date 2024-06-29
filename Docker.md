@@ -9,4 +9,4 @@ when starting sentry by docker-compose, got Error: `context canceled`, mostly be
 ### Storage
 sentry-kafka consumes too much storage:
 - `docker system df -v`
-- not solved (maybe by [clean up](https://github.com/getsentry/self-hosted?tab=readme-ov-file#event-retention))
+- not solved (maybe by [clean up](https://github.com/getsentry/self-hosted?tab=readme-ov-file#event-retention), [reducing disk usage](https://develop.sentry.dev/self-hosted/troubleshooting/#reducing-disk-usage) and [run by custom env](https://develop.sentry.dev/self-hosted/#configuration))
