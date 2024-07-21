@@ -66,7 +66,7 @@ db.createUser(userObj) | `db.createUser({user:'admin',pwd:'123456',roles:['root'
 
 ## Backup & Restore
 * `mongodump -d dbName -o dir`
-* `mongodump --host 127.0.0.1 --db dbName -username userName --password userPass --out ./mongodump/dumpdb`
+* `mongodump --host 127.0.0.1 --db dbName --username userName --password userPass --authenticationDatabase admin --out ./mongodump/`
 * `mongorestore -d dbName dir/dbName`
 ```shell
 dbs=( db1 db2 )
