@@ -67,6 +67,7 @@ db.createUser(userObj) | `db.createUser({user:'admin',pwd:'123456',roles:['root'
 ## Backup & Restore
 * `mongodump -d dbName -o dir`
 * `mongodump --host 127.0.0.1 --db dbName --username userName --password userPass --authenticationDatabase admin --out ./mongodump/`
+* `mongodump --uri "mongodb://user1:star%2Adollar%24@127.0.0.1:37017/?authSource=admin&socketTimeoutMS=60000&connectTimeoutMS=60000" --db business --collection product --numParallelCollections=4 --forceTableScan --gzip --archive=./business.product.archive.gz`
 * `mongorestore -d dbName dir/dbName`
 ```shell
 dbs=( db1 db2 )
