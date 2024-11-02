@@ -4,7 +4,7 @@
 https://github.com/getsentry/self-hosted#customize-dotenv-env-file
 
 ### Docker
-when starting sentry by docker-compose, got Error: `context canceled`, mostly because the network is not stable, maybe the [Proxy](Linux#gfw) is lost.
+when starting sentry by docker-compose, got Error: `context canceled`, mostly because the network is not stable, maybe the [Proxy](Linux#gfw) is lost. It requires the use of both HTTP proxy and SOCKS proxy interchangeably.
 
 ### Storage
 sentry-kafka consumes too much storage:
