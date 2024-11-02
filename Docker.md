@@ -4,7 +4,10 @@
 https://github.com/getsentry/self-hosted#customize-dotenv-env-file
 
 ### Docker
-when starting sentry by docker-compose, got Error: `context canceled`, mostly because the network is not stable, maybe the [Proxy](Linux#gfw) is lost. It requires the use of both HTTP proxy and SOCKS proxy interchangeably.
+- when ./install.sh sentry, **It requires the use of both HTTP proxy and SOCKS proxy interchangeably**.
+- when starting sentry by docker-compose, got Error: `context canceled`, mostly because the network is not stable, maybe the [Proxy](Linux#gfw) is lost.
+- for error like this
+```W: Failed to fetch http://deb.debian.org/debian/dists/bookworm/InRelease  Could not connect to 127.0.0.1:8080 (127.0.0.1). - connect (111: Connection refused)``` it might have already cached the proxy, so `docker-compose build --no-cache symbolicator-cleanup` or `docker-compose build --no-cache` may work.
 
 ### Storage
 sentry-kafka consumes too much storage:
