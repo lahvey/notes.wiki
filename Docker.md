@@ -19,6 +19,8 @@ sentry-kafka consumes too much storage:
 ```sh
 #!/bin/bash
 
+docker exec -i sentry-self-hosted-postgres-1 bash -c "psql -U postgres -d postgres -c \"DELETE FROM public.nodestore_node WHERE \"timestamp\" < NOW() - INTERVAL '7 days';\""
+
 docker exec -i sentry-self-hosted-postgres-1 bash -c "psql -U postgres -d postgres -c 'VACUUM FULL public.nodestore_node;'"
 
 ```
