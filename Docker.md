@@ -9,6 +9,10 @@ https://github.com/getsentry/self-hosted#customize-dotenv-env-file
 export https_proxy=http://127.0.0.1:1080
 export http_proxy=http://127.0.0.1:1080
 ```
+or
+```shell
+ALL_PROXY=http://127.0.0.1:1080 ./install.sh
+```
 - when starting sentry by docker-compose, got Error: `context canceled`, mostly because the network is not stable, maybe the [Proxy](Linux#gfw) is lost.
 - for error like this:
 
