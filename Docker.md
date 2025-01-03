@@ -5,6 +5,10 @@ https://github.com/getsentry/self-hosted#customize-dotenv-env-file
 
 ### Docker
 - when ./install.sh sentry, **It requires the use of both HTTP proxy and SOCKS proxy interchangeably**.
+```shell
+export https_proxy=http://127.0.0.1:1080
+export http_proxy=http://127.0.0.1:1080
+```
 - when starting sentry by docker-compose, got Error: `context canceled`, mostly because the network is not stable, maybe the [Proxy](Linux#gfw) is lost.
 - for error like this:
 
