@@ -3,6 +3,9 @@
 ### .env.custom
 https://github.com/getsentry/self-hosted#customize-dotenv-env-file
 
+### Docker Desktop
+- Remove proxy setting from `C:\Users\[USERNAME]\AppData\Roaming\Docker\settings.json`
+
 ### Docker
 - when ./install.sh sentry, **It requires the use of both HTTP proxy and SOCKS proxy interchangeably**.
 ```shell
