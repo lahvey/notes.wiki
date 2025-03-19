@@ -8,9 +8,11 @@ https://github.com/getsentry/self-hosted#customize-dotenv-env-file
 
 ### Docker
 - when ./install.sh sentry, **It requires the use of both HTTP proxy and SOCKS proxy interchangeably**.
+- when docker images need to install packages, unset the proxy.
 ```shell
-export https_proxy=http://127.0.0.1:1080
-export http_proxy=http://127.0.0.1:1080
+export https_proxy=http://127.0.0.1:1080 && export http_proxy=http://127.0.0.1:1080 && export no_proxy=localhost,127.0.0.1
+unset https_proxy && unset http_proxy
+curl -v -x http://127.0.0.1:1080 https://www.google.com
 ```
 or
 ```shell
@@ -22,6 +24,14 @@ ALL_PROXY=http://127.0.0.1:1080 ./install.sh
 `W: Failed to fetch http://deb.debian.org/debian/dists/bookworm/InRelease  Could not connect to 127.0.0.1:8080 (127.0.0.1). - connect (111: Connection refused)`
 
 it might have already cached the proxy, so `docker-compose build --no-cache symbolicator-cleanup` or `docker-compose build --no-cache` may work.
+
+or use aliyun mirror (`/etc/docker/daemon.json`) for first part install, and after send data choice, use docker proxy.
+```conf
+{
+  "data-root": "/data/docker",
+  "registry-mirrors": ["https://xxx.mirror.aliyuncs.com"]
+}
+```
 
 ### Storage
 sentry-kafka consumes too much storage:
